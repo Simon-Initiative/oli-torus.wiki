@@ -3,19 +3,20 @@ This page outlines fundamental system design choices
 ## Roles
 System roles are divided into two categories. A user can be represented by a single role in each category.
 
-#### Authoring
+### Authoring
 
-**Author**: Someone who owns and/or contributes to the creation of course content
+| Role             |  Description       |
+| ---------------- |:-------------:|
+| **Author**       | Someone who owns and/or contributes to the creation of course content |
+| **Administrator**| Someone who is in charge of administering the entire system. Administrators have complete access to all content and administrative tools. |
 
-**Administrator**: Someone who is in charge of administering the entire system. Administrators have complete access to all content and administrative tools.
+### Delivery
 
-#### Delivery
-
-**Student**: Someone who has accessed the system from an LMS as a student. Students have the ability to view course content, complete coursework and earn assignment grades.
-
-**Instructor**: Someone who has accessed the system from an LMS as an instructor. Instructors can create/edit a course section and modify content for that section.
-
-**Administrator**: Someone who has accessed the system from an LMS as an administrator. Administrators have all the same capabilities as instructors as well as the ability change institution-wide settings such as LTI integration or policies.
+| Role              |  Description       |
+| ----------------- |:-------------:|
+| **Student**       | Someone who has accessed the system from an LMS as a student. Students have the ability to view course content, complete coursework and earn assignment grades. |
+| **Instructor**    | Someone who has accessed the system from an LMS as an instructor. Instructors can create/edit a course section and modify content for that section. |
+| **Administrator** | Someone who has accessed the system from an LMS as an administrator. Administrators have all the same capabilities as instructors as well as the ability change institution-wide settings such as LTI integration or policies. |
 
 ## System Ontology
 
