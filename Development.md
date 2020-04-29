@@ -12,7 +12,7 @@ The following steps will guide you through the setup of a canvas course and LTI 
 1. In torus, create an institution by signing in to an authoring account and going to the root path (https://localhost/), click "My Institutions" and click "Add Institution". (you may also use an existing institution). Take note of the consumer key and shared secret, these will be used in the following steps.
 1. Use ngrok on your local development machine to tunnel localhost:4000 to a FQDN: `ngrok http 4000`. Take note of the generated https:// address in the console output, it will be used in the following steps.
 1. Create an account on canvas, if you don't have one already. This account will need admin or instructor privileges (depending on your canvas configuration, admin privileges might be necessary when configuring an LTI connection).
-1. Create a new course in canvas for development use with you local torus instance.
+1. Create a new course in canvas for development use with your local torus instance.
 1. Create a new module in your course to hold the LTI link to torus
 1. In Settings > Apps, click the "+ App" Button to configure a new LTI connection
 1. Fill out the required fields, noting the following field values:
