@@ -4,8 +4,15 @@ Client-side code here refers to any code written by Torus developers that runs c
 
 Each item here is categorized as either a rule (required) or a guideline (recommended but not absolutely required). Guidelines recognize that there are always unique circumstances where it makes sense to depart from the recommendation. 
 
-### Language choice
+### Core language
 
 Rule: All client-side code must be written in Typescript as opposed to being written directly in JavaScript. 
 
-### UI
+Guideline: Code should be written leveraging immutable data structures and techniques as must as possible.  Legacy Echo code that ports Immutable.js code can stay as-is, but new code should be written using Immer.js.  It is also fine to use the `Object.assign({}, current, update)` pattern as well. 
+
+### UI library/framework
+
+Rule: User interfaces must be built using React
+
+
+Guideline: 
