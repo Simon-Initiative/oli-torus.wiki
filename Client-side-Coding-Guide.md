@@ -16,6 +16,18 @@ Developers should leverage the TypeScript type system to model the domain as muc
 
 Developers should add TypeScript type annotations to all new code.  The `tslint` configuration will enforce this in most places. 
 
+Developers should use the TypeScript `type` construct over an `interface` for all cases except for when extensibility is needed. For example, a `type` cannot be used in the following:
+
+```javascript
+interface Identifiable {
+  id: string;
+}
+
+export interface Paragraph extends Identifiable {
+  type: 'p';
+}
+```
+
 ### Async code
 
 Async code should be written using standard ES6 Promise support. 
