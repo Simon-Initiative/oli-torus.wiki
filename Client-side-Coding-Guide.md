@@ -10,6 +10,16 @@ All client-side code must be written in Typescript as opposed to being written d
 
 All code must conform to the [AirBnb TypeScript Style Conventions](https://github.com/airbnb/javascript).  A `tslint` configuration exists in `assets/` directory to allow one's editor to enforce that standard.  A GitHub build step will fail for any PR that includes code that violates the standard. 
 
+### Types
+
+Developers should leverage the TypeScript type system to model the domain as much as possible. This includes using type aliases, union and intersection types, discriminated union types, and utility types (`Partial<Type>`, `Readonly<Type>`, etc). 
+
+Developers should add TypeScript type annotations to all new code.  The `tslint` configuration will enforce this in most places. 
+
+### Async code
+
+Async code should be written using standard ES6 Promise support. 
+
 ### Functional programming
 
 Code should be written in a functional programming style, leveraging first-class functions, programming as transformation, immutability, pure functions, etc. 
