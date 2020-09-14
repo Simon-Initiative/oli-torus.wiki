@@ -2,17 +2,34 @@ This document outlines the rules and guidelines for client-side code development
 
 Client-side code here refers to any code written by Torus developers that runs client-side in the browser.  This includes complete standalone React applications and small snippets of code that run in the context of a server-rendered page. 
 
-Each item here is categorized as either a rule (required) or a guideline (recommended but not absolutely required). Guidelines recognize that there are always unique circumstances where it makes sense to depart from the recommendation. 
+Each item here is categorized as either a rule (required) or a guideline (recommended but not absolutely required). Guidelines recognize that there are always unique circumstances where it makes sense to depart from the recommendation. Rules will include words like `must` and `always` and guidelines include words like `should` and `can`.
 
-### Core language
+## Core language
 
-Rule: All client-side code must be written in Typescript as opposed to being written directly in JavaScript. 
+All client-side code must be written in Typescript as opposed to being written directly in JavaScript. 
 
-Guideline: Code should be written leveraging immutable data structures and techniques as must as possible.  Legacy Echo code that ports Immutable.js code can stay as-is, but new code should be written using Immer.js.  It is also fine to use the `Object.assign({}, current, update)` pattern as well. 
+All code must conform to the [AirBnb TypeScript Style Conventions](https://github.com/airbnb/javascript).  A `tslint` configuration exists in `assets/` directory to allow one's editor to enforce that standard.  A GitHub build step will fail for any PR that includes code that violates the standard. 
+
+### Functional programming
+
+Code should be written in a functional programming style, leveraging first-class functions, programming as transformation, immutability, pure functions, etc. 
+
+#### Immutability
+
+Code should be written leveraging immutable data structures and techniques as must as possible, this is particular importance in React-based UI code.  
+
+Legacy Echo code that ports existing Immutable.js code can stay as-is, but new code that needs immutable data structures should be written using Immer.js.  
+
+Developers can use the `Object.assign({}, current, update)` pattern as well. 
+
+#### Programming as transformation
+
+For conciseness and readability, Code should make heavy use of `map` and `reduce` style data transformations instead of imperative loops and similar constructs. 
 
 ### UI library/framework
 
-Rule: User interfaces must be built using React
+User interfaces must be built using React.
+
+Developers should seek first to implement a React component as a functional stateless component.  State, if needed, should be added via `useState` or `useReducer` hooks.  Side effects should be incorporated via `useEffect`.  For more complicated use cases it is acceptable to fall back to a traditional, class-based React component. 
 
 
-Guideline: 
