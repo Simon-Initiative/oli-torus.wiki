@@ -46,7 +46,15 @@ Developers can use the `Object.assign({}, current, update)` pattern as well.
 
 #### Programming as transformation
 
-For conciseness and readability, Code should make heavy use of `map` and `reduce` style data transformations instead of imperative loops and similar constructs. 
+For conciseness and readability, Code should make heavy use of `map` and `reduce` style data transformations instead of imperative loops and similar constructs. For example:
+
+```javascript
+return Object.keys(textEntity)
+  .filter(attr => textEntity[attr] === true)
+  .map(attr => supportedMarkTags[attr])
+  .filter(mark => mark)
+  .reduce((acc, mark) => `<${mark}>${acc}</${mark}>`, text);
+```
 
 ## UI 
 
