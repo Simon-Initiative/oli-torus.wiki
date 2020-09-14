@@ -36,10 +36,26 @@ Developers can use the `Object.assign({}, current, update)` pattern as well.
 
 For conciseness and readability, Code should make heavy use of `map` and `reduce` style data transformations instead of imperative loops and similar constructs. 
 
-### UI library/framework
+## UI 
+
+### Library/framework
 
 User interfaces must be built using React.
 
 Developers should seek first to implement a React component as a functional stateless component.  State, if needed, should be added via `useState` or `useReducer` hooks.  Side effects should be incorporated via `useEffect`.  For more complicated use cases it is acceptable to fall back to a traditional, class-based React component. 
+
+### State management
+
+Developers should strive to use the simplest approach possible for global state management.  The simplest approach being not using any third-party state management library and instead just maintaining all top-level state in a component (via `useReducer` or one or more `useState` hooks) and passing it down through properties.  This approach only scales so far, thus for more complicated applications developers should fall back to a third-party library for global state management. 
+
+### Styling
+
+Components should leverage Bootstrap 4 and be written in a way that works with the Torus theming approach. TODO add more details here, but a main takeaway is that any custom CSS should be captured in a `.scss` definition file. 
+
+## Testing
+
+Code should be unit tested using the existing `jest` based unit testing infrastructure. 
+
+UI code should be structured in a way that allows the implementation of the logic to be decoupled from the UI implementation, so that this logic can be easily unit tested. 
 
 
