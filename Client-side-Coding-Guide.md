@@ -8,7 +8,7 @@ Each item here is categorized as either a rule (required) or a guideline (recomm
 
 All client-side code must be written in Typescript as opposed to being written directly in JavaScript. 
 
-All code must conform to the [AirBnb TypeScript Style Conventions](https://github.com/airbnb/javascript).  A `tslint` configuration exists in `assets/` directory to allow one's editor to enforce that standard.  A GitHub build step will fail for any PR that includes code that violates the standard. 
+All code must conform to the [AirBnb TypeScript Style Conventions](https://github.com/airbnb/javascript).  A `tslint` configuration exists in `assets/` directory to allow one's editor to enforce that standard.  A GitHub build step will fail for any PR that includes code that violates the standard.  The specific tslint AirBnb config that we use is [https://github.com/progre/tslint-config-airbnb](https://github.com/progre/tslint-config-airbnb)
 
 ### Types
 
@@ -30,7 +30,7 @@ export interface Paragraph extends Identifiable {
 
 ### Async code
 
-Async code should be written using standard ES6 Promise support. 
+Async code should be written using standard ES6 Promise support or async/await features.
 
 ### Functional programming
 
@@ -67,6 +67,8 @@ Developers should seek first to implement a React component as a functional stat
 ### State management
 
 Developers should strive to use the simplest approach possible for global state management.  The simplest approach being not using any third-party state management library and instead just maintaining all top-level state in a component (via `useReducer` or one or more `useState` hooks) and passing it down through properties.  This approach only scales so far, thus for more complicated applications developers should fall back to a third-party library for global state management. 
+
+Our team's experience with Redux overall has been positive, but we recognize that there is a substantial amount of boilerplate in a type-safe Redux implementation.  Given that Torus client tends to have smaller, more focused apps we are seeking lighter-weight Redux alternatives including `useReducer` and up and coming new libraries such as [https://recoiljs.org/](https://recoiljs.org/)
 
 ### Styling
 
