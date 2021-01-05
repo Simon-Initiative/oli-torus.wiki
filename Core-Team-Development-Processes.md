@@ -8,6 +8,17 @@
 ## Release
 
 1. Developer opens a PR against `master` to update the version in `mix.exs` and to update the release date within `CHANGELOG.md`. 
-2. PR lands to `master` with a commit message having a prefix of `[RELEASE]`. 
+2. PR lands to `master` with a commit message of `[RELEASE] x.y.z` with the appropriate version number.  
 3. A PR is opened to merge `master` to `test`, after it builds and merged any required testing is done on `tokamak.oli.cmu.edu`
 4. A PR is opened to merge `master` to `prod`.  After it builds it is merged to trigger the deployment to production. 
+
+## Examples
+
+The following is an example of what the above guidelines yield in the commit history on `master`:
+
+```
+[RELEASE] v0.4.1
+[BUG FIX] Restored ability to sort media items by size
+[BUG FIX] Corrected position of image thumbnails within media library
+[FEATURE] Added new Ordering activity type
+```
