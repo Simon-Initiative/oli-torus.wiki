@@ -11,7 +11,7 @@ TODO: include a screenshot of the exact spot where one updates this aggregate co
 
 1. Developer opens a PR against `master` to update the version in `mix.exs` and to update the release date within `CHANGELOG.md`. 
 1. PR lands to `master` with a commit message of `[RELEASE] x.y.z` with the appropriate version number.  
-1. A [Github Release](https://github.com/Simon-Initiative/oli-torus/releases) is created with the **Tag version** and **Release title** formatted as `vx.y.z` (e.g. `v1.0.0`) and the corresponding list of **Enhancements** and **Features** any any other relevant information for the release copied from `CHANGELOG.md` into the description.
+1. A [Github Release](https://github.com/Simon-Initiative/oli-torus/releases) is created with the **Tag version** and **Release title** formatted as `vx.y.z` (e.g. `v1.0.0`) and the corresponding list of **Enhancements** and **Features** as well as any other relevant information for the release copied from `CHANGELOG.md` into the description.
 1. A PR is opened to merge `master` to `test`, after it builds and merged any required testing is done on `tokamak.oli.cmu.edu`
 1. A PR is opened to merge `master` to `prod`.  After it builds it is merged to trigger the deployment to production. 
 
