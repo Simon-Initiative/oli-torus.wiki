@@ -36,19 +36,19 @@ To manually configure an LTI 1.3 integration in Torus, we need to gather some im
 
 1. In Torus as an Administrator, select "Institutions" from the sidebar on the left of the workspace, then click "Register New Institution"
 
-    <img src="./images/institutions_link.png" width="300px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institutions_link.png" width="300px" />
 
 1. Enter your Institution's details and click "Save"
 
-    <img src="./images/register_institution.png" width="300px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/register_institution.png" width="300px" />
 
 1. Click the "Details" button for the institution you just created
 
-    <img src="./images/institution_details_link.png" width="150px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_details_link.png" width="150px" />
 
 1. Click "Add Registration" and enter registration details, which are outlined above and should be provided by your LMS administrator. You may use a placeholder value for Client ID if you haven't configured an LTI Key in your LMS yet, but it is very important you return and update this value before launching into Torus. When finished, click on the registration labeled by its **[Issuer - Client ID]** to expand it.
 
-    ![img](./images/institution_example.png)
+    ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_example.png)
 
 1. Click "Add Deployment" and enter the Deployment ID saved from the instructions below when you created a deployment in your LMS. Click "Save".
 
@@ -66,15 +66,15 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
 
 1. In Canvas using the left main menu, select Admin > [Admin Account Name].
 
-    <img src="./images/admin_all_accounts.png" width="400px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/admin_all_accounts.png" width="400px" />
 
     Then click "Developer Keys" link
 
-    <img src="./images/developer_keys_link.png" width="200px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/developer_keys_link.png" width="200px" />
 
 1. Under Developer Keys, click "+ Developer Key" > "+ LTI Key"
 
-    <img src="./images/developer_keys.png" width="800px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/developer_keys.png" width="800px" />
 
 1. You have two options when configuring an LTI 1.3 Developer Key in Canvas:
 
@@ -87,7 +87,7 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
         - **Redirect URIs:** https://torus.oli.cmu.edu/lti/launch
         - **Developer Key JSON URL:** https://torus.oli.cmu.edu/lti/developer_key.json
 
-        ![img](./images/developer_key_json_url.png)
+        ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/developer_key_json_url.png)
 
         Click "Save"
 
@@ -106,7 +106,7 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
         - **Public JWK URL:** https://torus.oli.cmu.edu/.well-known/jwks.json
         - **Placements:** Configure depending on your needs, or leave defaults
 
-        ![img](./images/key_settings.png)
+        ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/key_settings.png)
 
         Click "Save".
 
@@ -124,24 +124,24 @@ Canvas Docs: https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-a
 
 1.  Navigate to your course and click "Settings" > "Apps"
 
-    <img src="./images/settings_link.png" width="200px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/settings_link.png" width="200px" />
 
-    <img src="./images/settings_add_app.png" width="800px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/settings_add_app.png" width="800px" />
 
 1. Select Configuration Type "By Client ID" and insert the **Client ID** we kept from the previous steps. Click "Submit". When prompted to install the tool, select "Install".
-    <img src="./images/add_app.png" width="800px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/add_app.png" width="800px" />
 
 1. We must configure this specific deployment with torus, as mentioned in the previous section 'Configuring LTI 1.3 in Torus'. To do this, we must get the **Deployment ID** by Selecting the "gear" menu > Deployment Id.
 
-    <img src="./images/deployment_gear_icon.png" width="200px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/deployment_gear_icon.png" width="200px" />
 
-    <img src="./images/deployment_id.png" width="500px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/deployment_id.png" width="500px" />
 
     Copy this entire ID and use it to configure a deployment in Torus as outlined in the previous section 'Configuring LTI 1.3 in Torus'.
 
 
 1. If you configured your LTI 1.3 Developer Key with placements other than Link, you will see Torus appear in those places. Otherwise, the default placement is a **Link Selection** placement which allows you to add Torus to any module in your course as you normally would by clicking the plus "+" button on a module, selecting "External Tool" and finally selecting the Torus tool we just added. Click "Add Item".
-    <img src="./images/add_external_tool.png" width="800px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/add_external_tool.png" width="800px" />
 
 1. Navigate to Torus through the placement you configured, and you should be guided through course setup, which is outside the scope of this document. If you see any errors related to your LTI configuration, you may need to revisit the previous section 'Configuring LTI 1.3 in Torus' or your canvas instance may be improperly configured. The error message should give you an indication of the specific issue and provide a link to OLI support for further help if needed.
 
