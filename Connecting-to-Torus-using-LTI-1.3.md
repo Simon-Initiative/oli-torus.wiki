@@ -19,40 +19,17 @@ There is some flexibility to how these concepts could be represented for an orga
 
 Institutions, registrations and deployments are currently created and managed by a Torus administrator. In the future, we plan to add more flexibility on how these entities can be registered and approved. For now, please contact OLI if you wish to deliver a Torus course from your organization's LMS. If you are running your own instance of Torus, the steps below outline the process for creating these entities required for LTI 1.3 integration with an LMS.
 
-## Configuring LTI 1.3 in Torus
+## Connecting with Torus using LTI 1.3
 
-## Manual LTI 1.3 Configuration in Torus (Torus Admin)
+To get connected with Torus, you must first configure your LMS LTI 1.3 connection. This process will vary depending on your institution's LMS, but the basic principles are the same. Refer to the specific instructions for your LMS in the [Configuring LTI 1.3 in LMS](#configuring-lti1.3-in-lms) section below. You will only have to perform this setup process once for your LMS.
 
-To manually configure an LTI 1.3 integration in Torus, we need to gather some important LMS details first. These details can usually be supplied by an LMS administrator. For certain values such as Client ID and Deployment ID, you will need to configure Torus in your LMS first before you can get this value. It is recommended you or your LMS administrator follow the steps in the section 'Configuring LTI 1.3 in LMS' below to obtain this.
+After you LMS has been configured, you should be able to access Torus from your LMS. The first time you launch into Torus from your LMS, you will be presented with a "Register Your Institution" form. Please fill out this form and allow OLI up to 2 business days to review and approve your request.
 
-  - **Issuer** (e.g. https://canvas.oli.cmu.edu)
-  - **Client ID:** This is obtained by creating an LTI 1.3 Developer Key in the LMS. See specific instructions below depending on your LMS.
-  - **Key Set Url** (e.g. https://canvas.oli.cmu.edu/api/lti/security/jwks)
-  - **Auth Token Url** (e.g. https://canvas.oli.cmu.edu/login/oauth2/token)
-  - **Auth Login Url** (e.g. https://canvas.oli.cmu.edu/api/lti/authorize_redirect)
-  - **Auth Server Url** (e.g. https://canvas.oli.cmu.edu)
-  - **KID** (e.g. 2018-05-18T22:33:20Z). This can also be obtained by entering the **Key Set URL** in your browser and extracting the first value for `"kid":"2018-05-18T22:33:20Z"`
-  - **Deployment ID** This is obtained by creating an LTI 1.3 Deployment in the LMS. See specific instructions below depending on your LMS.
+<img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_request.png" width="800px" />
 
-1. In Torus as an Administrator, select "Institutions" from the sidebar on the left of the workspace, then click "Register New Institution"
+If your are running your own instance of Torus, your Torus admin will need to approve this request under Institutions > Pending Requests.
 
-    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institutions_link.png" width="300px" />
-
-1. Enter your Institution's details and click "Save"
-
-    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/register_institution.png" width="300px" />
-
-1. Click the "Details" button for the institution you just created
-
-    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_details_link.png" width="150px" />
-
-1. Click "Add Registration" and enter registration details, which are outlined above and should be provided by your LMS administrator. You may use a placeholder value for Client ID if you haven't configured an LTI Key in your LMS yet, but it is very important you return and update this value before launching into Torus. When finished, click on the registration labeled by its **[Issuer - Client ID]** to expand it.
-
-    ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_example.png)
-
-1. Click "Add Deployment" and enter the Deployment ID saved from the instructions below when you created a deployment in your LMS. Click "Save".
-
-1. Once you have a **Registration** and a **Deployment** configured for your **Institution**, you can now return to your LMS and launch into Torus and you will be guided through course setup, which is outside the scope of this document.
+Once your request has been approved, you should now be able to access Torus from your LMS which will guide you through course setup.
 
 ## Configuring LTI 1.3 in LMS
 
@@ -150,3 +127,37 @@ Coming soon...
 
 ### Moodle
 Coming soon...
+
+
+## Manual LTI 1.3 Configuration in Torus (Torus Admin)
+
+To manually configure an LTI 1.3 integration in Torus, we need to gather some important LMS details first. These details can usually be supplied by an LMS administrator. For certain values such as Client ID and Deployment ID, you will need to configure Torus in your LMS first before you can get this value. It is recommended you or your LMS administrator follow the steps in the section 'Configuring LTI 1.3 in LMS' below to obtain this.
+
+  - **Issuer** (e.g. https://canvas.oli.cmu.edu)
+  - **Client ID:** This is obtained by creating an LTI 1.3 Developer Key in the LMS. See specific instructions below depending on your LMS.
+  - **Key Set Url** (e.g. https://canvas.oli.cmu.edu/api/lti/security/jwks)
+  - **Auth Token Url** (e.g. https://canvas.oli.cmu.edu/login/oauth2/token)
+  - **Auth Login Url** (e.g. https://canvas.oli.cmu.edu/api/lti/authorize_redirect)
+  - **Auth Server Url** (e.g. https://canvas.oli.cmu.edu)
+  - **KID** (e.g. 2018-05-18T22:33:20Z). This can also be obtained by entering the **Key Set URL** in your browser and extracting the first value for `"kid":"2018-05-18T22:33:20Z"`
+  - **Deployment ID** This is obtained by creating an LTI 1.3 Deployment in the LMS. See specific instructions below depending on your LMS.
+
+1. In Torus as an Administrator, select "Institutions" from the sidebar on the left of the workspace, then click "Register New Institution"
+
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institutions_link.png" width="300px" />
+
+1. Enter your Institution's details and click "Save"
+
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/register_institution.png" width="300px" />
+
+1. Click the "Details" button for the institution you just created
+
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_details_link.png" width="150px" />
+
+1. Click "Add Registration" and enter registration details, which are outlined above and should be provided by your LMS administrator. You may use a placeholder value for Client ID if you haven't configured an LTI Key in your LMS yet, but it is very important you return and update this value before launching into Torus. When finished, click on the registration labeled by its **[Issuer - Client ID]** to expand it.
+
+    ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_example.png)
+
+1. Click "Add Deployment" and enter the Deployment ID saved from the instructions below when you created a deployment in your LMS. Click "Save".
+
+1. Once you have a **Registration** and a **Deployment** configured for your **Institution**, you can now return to your LMS and launch into Torus and you will be guided through course setup, which is outside the scope of this document.
