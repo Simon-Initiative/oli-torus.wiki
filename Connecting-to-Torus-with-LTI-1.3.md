@@ -7,10 +7,10 @@ Many LMSs currently support the LTI 1.3 standard including Canvas, Blackboard, M
 ## Concepts
 
 ### Institutions
-Torus has the concept of an **Institution** which represents an organization whom wishes to use Torus, typically from their own self-hosted LMS or a cloud-hosted one. For example, Carnegie Mellon University would be considered an institution, and so is The Open Learning Initiative (OLI). OLI operates some of it's paid and open + free courses from Torus using a self-hosted instance of canvas at canvas.oli.cmu.edu. Institutions are also referred to as Platforms in the LTI standard and are represented by a unique `issuer` field. (typically a URL e.g. https://canvas.oli.cmu.edu).
+Torus has the concept of an **Institution** which represents an organization whom wishes to use Torus, typically from their own self-hosted LMS or a cloud-hosted one. For example, Carnegie Mellon University would be considered an institution, and so is The Open Learning Initiative (OLI).
 
 ### Registrations
-A **Registration** is the next level down from an institution in Torus. An example of an institution with multiple registrations could be an organization that has multiple LMSs. Each one of these LMSs may belong to the same **Institution** but will have separate registrations. The `client_id` represents a unique registration within the institution.
+A **Registration** represents a configured LTI connection from an institution in Torus. Typically an institution will have a single registration but there may be certain cases where an institution has multiple registrations could be an institution that has multiple LMSs. Each one of these LMSs may belong to the same **Institution** but will have separate registrations. The combination of `issuer` (typically a URL e.g. https://canvas.oli.cmu.edu) and `client_id` represents a globally unique registration. The issuer represents the LTI Platform, not necessarily the institution. For example, `https://canvas.instructure.com` is the issuer that represents any institution who may be using Instructure's cloud platform and the client id represents the specific registration, and therefore institution.
 
 ### Deployments
 A **Deployment** can be thought of as the next tier below registrations. A registration may have many deployments. For example, a **Registration** may have one deployment for every course, or a single deployment shared globally across the entire LMS.
@@ -89,11 +89,11 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
 
 1. Enable the newly created LTI Key by setting it to "ON". Your LTI 1.3 key is now configured and ready to use!
 
-    <img src="./images/on.png" width="200px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/on.png" width="200px" />
 
 1. Copy the corresponding number under details for future use, (e.g. 10000000000034). This will be our **Client ID**.
 
-    <img src="./images/client_id.png" width="200px" />
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/client_id.png" width="200px" />
 
 #### Add Torus as an External Tool link in your Canvas course
 
