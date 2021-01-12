@@ -21,7 +21,7 @@ The following is an example of what the above guidelines yield in the commit his
 
 ```
 [RELEASE] v0.4.1
-[BUG FIX] Restored ability to sort media items by size
-[BUG FIX] Corrected position of image thumbnails within media library
-[FEATURE] Added new Ordering activity type
+[BUG FIX] #123 Restored ability to sort media items by size
+[BUG FIX] #124 Corrected position of image thumbnails within media library
+[FEATURE] #125 Added new Ordering activity type
 ```
