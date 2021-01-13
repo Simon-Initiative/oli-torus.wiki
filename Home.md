@@ -9,4 +9,4 @@
 * System Design
   - [High-level concepts](System-Design)
   - [Miscellaneous Design Notes](Torus-Development)
-
+  - [Publication Model](publication-model)
