@@ -3,7 +3,7 @@
 1. Developer performs feature work or bug fix on a branch off of `master`. 
 2. Developer opens a pull request against `master` once the work is completed. The PR should include a change to `CHANGELOG.md` summarizing the work. 
 3. Reviewer reviews the PR and either requests changes or approves.
-4. After approval, the reviewer **squashes and merges** to master, updating the commit message to provide a message that summarizes the entirety of the work item. This aggregate commit message must be prefixed with either `[BUG FIX] #123` or `[FEATURE] #123` where 123 is the Issue number.
+4. After approval, the reviewer **squashes and merges** to master, updating the commit message to provide a message that summarizes the entirety of the work item. This aggregate commit message must be prefixed with either `[BUG FIX] #123 a description` or `[FEATURE] #123 another description` where 123 is the Issue number.
 
 [[/images/message.png]]
 
