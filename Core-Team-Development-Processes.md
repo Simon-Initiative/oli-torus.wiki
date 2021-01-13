@@ -7,8 +7,6 @@
 
 [[/images/message.png]]
 
-![](images/message.png)
-
 ## Release
 
 1. Developer opens a PR against `master` to update the version in `mix.exs` and to update the release date within `CHANGELOG.md`. 
