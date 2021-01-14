@@ -38,7 +38,7 @@ to a specific publication.
 
 As an example of this publication model, consider the following table of
 `Published Resource` records, all from one course project that consists
-of two resources `R1` and `R2` that have revision records `V1` and `V2`, respectively. Initially the course has one publication (`P1`) so the published resource records look like:
+of two resources identified by `R1` and `R2` that have revision records identified by `V1` and `V2`, respectively. Initially the course has one publication identified by `P1` so the published resource records look like:
 
 | Publication | Resource | Revision |
 | ---------------- |:-------------:|:-------------:|
