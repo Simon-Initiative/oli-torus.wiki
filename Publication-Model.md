@@ -1,5 +1,3 @@
-# Publication Model
-
 ## Overview
 
 Torus employs a publication model that is designed to support: 
