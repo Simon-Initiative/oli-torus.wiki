@@ -1,5 +1,3 @@
-# Document Locking Approach
-
 ## Overview
 
 Torus authoring is designed to support only one user editing a document at a time. To
