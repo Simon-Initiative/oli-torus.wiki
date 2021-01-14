@@ -9,8 +9,8 @@
 * System Design
   - [High-level concepts](System-Design)
   - [Miscellaneous Design Notes](Torus-Development)
-  - [Publication Model](publication-model)
-  - [Document Locking Approach](locking)
+  - [Publication Model](Publication-Model)
+  - [Document Locking Approach](Document-Locking-Approach)
 * Activity SDK
   - [Overview](Activity-SDK-Overview)
   - [Storage Service](Activity-SDK-Storage-Service)
