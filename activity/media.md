@@ -1,3 +1,0 @@
-# Media Service
-
-Coming Soon!
