@@ -12,7 +12,7 @@
   - [Publication Model](publication-model)
   - [Document Locking Approach](locking)
 * Activity SDK
-  - [Overview](/activity/overview)
+  - [Overview](activity/overview)
   - [Storage Service](/activity/storage)
   - [State Service](/activity/state)
   - [Objectives Service](/activity/objectives)
