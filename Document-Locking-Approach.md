@@ -13,5 +13,9 @@ The following sequence diagram overviews the locking implementation.
 
 [[/images/locking.png]]
 
+The important takeaways from the above diagram are:
+
+- The Torus framework for authoring takes care of obtaining and releasing document locks
+- An activity implementation can strictly rely on the `editMode` property given to it to determine whether it should enable or disable authoring
 
 
