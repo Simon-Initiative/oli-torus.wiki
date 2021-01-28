@@ -3,7 +3,7 @@
 
 ## LTI 1.3 Launch (Platform)
 
-An LTI launch begins with a form submission (POST) from the browser of a platform. The platform crafts the form using the pre-registered tool configuration. The form can either target the current window or an iframe embedded in the page. For example, this form will target the iframe below it:
+An LTI launch begins with a form submission (POST) from the webpage of a platform. The platform crafts the form using the pre-registered tool configuration. The form can either target the current window or an iframe embedded in the page. For example, this form will target the iframe below it:
 ```
 controller.ex
 -----------------------------------------------
@@ -32,3 +32,5 @@ lti_launch.html.eex
 
     <iframe src="about:blank" name="tool_content" title="Tool Content"></iframe>
 ```
+
+When the data is POSTed, the tool will validate the issuer, client_id, and login_hint and issue a redirect to the platform's OIDC (OpenID Connect) endpoint to authenticate the user
