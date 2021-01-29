@@ -234,7 +234,7 @@ Because the entire LTI handshake is performed by the browser, this redirect POST
 ### Step 4: Resource is displayed
 https://www.imsglobal.org/spec/security/v1p0/#step-4-resource-is-displayed
 
-Finally, if all validations have passed and the launch was successful, the LTI 1.3 resource will be displayed.
+Finally, if all validations have passed and the launch was successful, the LTI 1.3 resource will be displayed in the user's browser.
 
 ### References and Useful Links
 - Learning Tools Interoperability Core Specification - [http://www.imsglobal.org/spec/lti/v1p3/](http://www.imsglobal.org/spec/lti/v1p3/)
