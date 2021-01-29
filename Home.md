@@ -18,3 +18,5 @@
   - [Objectives Service](Activity-SDK-Objectives-Serivce)
   - [Media Service](Activity-SDK-Media-Service)
   - [Bulk Operations Support](Activity-SDK-Bulk-Operations)
+* LTI 1.3
+  - [Implementing LTI 1.3 in Elixir](Implementing-LTI-1.3-in-Elixir)
