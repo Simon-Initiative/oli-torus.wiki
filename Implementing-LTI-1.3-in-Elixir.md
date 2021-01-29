@@ -240,4 +240,4 @@ Finally, if all validations have passed and the launch was successful, the LTI 1
 - Learning Tools Interoperability Core Specification - [http://www.imsglobal.org/spec/lti/v1p3/](http://www.imsglobal.org/spec/lti/v1p3/)
 - IMS Security Framework - [https://www.imsglobal.org/spec/security/v1p0](https://www.imsglobal.org/spec/security/v1p0)
 - Canvas Platform Implementaion (authentication_controller.rb) - [https://github.com/instructure/canvas-lms/blob/master/app/controllers/lti/ims/authentication_controller.rb](https://github.com/instructure/canvas-lms/blob/master/app/controllers/lti/ims/authentication_controller.rb)
-- IMS PHP Tool Library (https://github.com/IMSGlobal/lti-1-3-php-library)[https://github.com/IMSGlobal/lti-1-3-php-library]
+- IMS PHP Tool Library [https://github.com/IMSGlobal/lti-1-3-php-library](https://github.com/IMSGlobal/lti-1-3-php-library)
