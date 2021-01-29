@@ -200,7 +200,7 @@ Here is an example of the LTI params within the id_token JWT. [Full example reso
 
 These params are encoded and signed as a JWT using RSA256 and the platform's private JWK, which can later be verfied by the tool using the platforms publicly accessible JWK.
 
-Because the entire LTI handshake is performed by the browser, this redirect POST can be accomplished by rendering an html form and (if enabled) using javascript to submit on the user's behalf.
+This redirect POST can be accomplished by rendering an html form and (if enabled) using javascript to submit on the user's behalf.
 
 ```html
 <!doctype html>
