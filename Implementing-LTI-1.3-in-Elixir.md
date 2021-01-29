@@ -114,7 +114,7 @@ https://www.imsglobal.org/spec/security/v1p0/#step-3-authentication-response
 
 The **platform** will recieve the authorize_redirect request from the tool and it will validate the required OIDC params are present, validate the login_hint is associated with the current user session, validate the client_id is associated with a registered tool, validate the redirect_url matches one of the registered urls, and finally validate the nonce has not been used before. If valid, the platform will issue one final POST request to the tool's specified redirect_uri with the recieved state token and an id_token JWT containing the LTI 1.3 claims such as user details, context info, and any other LTI specific or custom claims that may be supported by the platform.
 
-Here is an example of the LTI Params within an id_token JWT. [Full example resource link request](http://www.imsglobal.org/spec/lti/v1p3/#examplelinkrequest).
+Here is an example of the LTI params within the id_token JWT. [Full example resource link request](http://www.imsglobal.org/spec/lti/v1p3/#examplelinkrequest).
 
 ```elixir
 %{
