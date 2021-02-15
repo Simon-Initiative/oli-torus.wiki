@@ -2,6 +2,10 @@
 
 ## Documentation
 
+* Getting Started
+  - [Quick Start](Quick-Start)
+  - [Set up a Development Environment](Setup-Dev-Environment)
+  - [Production deployment instructions](How-Release-and-Production-Deployments-Work)
 * Process
   - [Client side coding guide](Client-side-Coding-Guide)
   - [Release and deployment instructions](How-Release-and-Production-Deployments-Work)
