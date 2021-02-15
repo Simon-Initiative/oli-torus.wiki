@@ -8,7 +8,6 @@
   - [Production deployment instructions](How-Release-and-Production-Deployments-Work)
 * Process
   - [Client side coding guide](Client-side-Coding-Guide)
-  - [Release and deployment instructions](How-Release-and-Production-Deployments-Work)
   - [Changelog and PR processes](Core-Team-Development-Processes)
 * System Design
   - [High-level concepts](System-Design)
