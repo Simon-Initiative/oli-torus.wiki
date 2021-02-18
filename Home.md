@@ -8,8 +8,10 @@
   - [Production deployment instructions](How-Release-and-Production-Deployments-Work)
 * Process
   - [Client side coding guide](Client-side-Coding-Guide)
-  - [Changelog and PR processes](Core-Team-Development-Processes)
+  - [Pull Request template](PR-Template)
+  - [Changelog and related processes](Core-Team-Development-Processes)
 * System Design
+  - [Introduction](System-Design-Introduction)
   - [High-level concepts](System-Design)
   - [Miscellaneous Design Notes](Torus-Development)
   - [Publication Model](Publication-Model)
