@@ -24,4 +24,9 @@ development.
     ```
     > NOTE: Use Ctrl+c to exit log streaming and `docker-compose down` to stop the server.
 
-1. Open your web browser to `https://localhost`
+1. Grep the logs for a line that has `oli_app     | your url is:` and open your web browser to that url
+    ```
+    $ docker-compose logs -f | grep "your url is:"
+    ```
+
+    You can also specify a static localtunnel subdomain using the `SUBDOMAIN` variable in `oli.env`
