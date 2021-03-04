@@ -23,7 +23,7 @@ Institutions, registrations and deployments are currently created and managed by
 
 To get connected with Torus, you must first configure your LMS LTI 1.3 connection. This process will vary depending on your institution's LMS, but the basic principles are the same. Refer to the specific instructions for your LMS in the [Configuring LTI 1.3 in LMS](#configuring-lti1.3-in-lms) section below. You will only have to perform this setup process once for your LMS.
 
-After you LMS has been configured, you should be able to access Torus from your LMS. The first time you launch into Torus from your LMS, you will be presented with a "Register Your Institution" form. Please fill out this form and allow OLI up to 2 business days to review and approve your request.
+After your LMS has been configured, you should be able to access Torus from your LMS. The first time you launch into Torus from your LMS, you will be presented with a "Register Your Institution" form. Please fill out this form and allow OLI up to 2 business days to review and approve your request.
 
 <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/institution_request.png" width="800px" />
 
