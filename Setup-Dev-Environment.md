@@ -79,7 +79,7 @@ This is the ideal development environment.
     ```
     $ mix phx.server
     ```
-    > NOTE: Use Ctrl+c to stop the Phoenix server
+    > **Note**: Use Ctrl+c to stop the Phoenix server
 
 1. Open your web browser to `https://localhost`.
 
