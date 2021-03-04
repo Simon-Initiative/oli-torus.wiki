@@ -88,7 +88,7 @@ This is the ideal development environment.
 
 ## Running Tests
 
-If using docker-compose, you can start a bash session to execute any of the following commands using `docker-compose exec app bash`
+> **Note**: If you are running using docker-compose as described in [**Quick Start**](Quick-Start), you can create a bash session to execute any of the following commands using `docker-compose exec app bash`
 
 1. Run client tests
     ```
@@ -125,4 +125,4 @@ When making an LTI connection from an LMS such as Canvas, we need an internet ac
 
 Torus supports LTI 1.3 integration and leverages the Learning Management System for course delivery.
 
-To configure an LTI connection, refer to the [Torus LTI 1.3 Manual Configuration](Torus-LTI-1.3-Manual-Configuration).
+To configure an LTI connection, refer to the [Torus LTI 1.3 Manual Configuration](https://github.com/Simon-Initiative/oli-torus/wiki/Torus-LTI-1.3-Manual-Configuration).
