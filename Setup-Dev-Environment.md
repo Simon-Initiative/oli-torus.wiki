@@ -81,7 +81,9 @@ This is the ideal development environment.
     ```
     > NOTE: Use Ctrl+c to stop the Phoenix server
 
-1. Open your web browser to `https://localhost`
+1. Open your web browser to `https://localhost`.
+
+> **Note**: In order to sign in, you must use **https** and accept the self-signed cert browser warning to avoid CSRF issues. If you would like to provide your own cert instead of accepting the included one, simply replace `priv/ssl/localhost.crt`.
 
 
 ## Running Tests
