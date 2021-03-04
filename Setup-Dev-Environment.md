@@ -41,7 +41,7 @@ This is the ideal development environment.
 
 1. Start dockerized postgres 12 via the included docker-compose file:
     ```
-    $ docker-compose up -d postgres && docker-compose logs -f
+    $ docker-compose up -d postgres
     ```
 
 1. Install server and client dependencies:
