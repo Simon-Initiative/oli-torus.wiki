@@ -26,3 +26,5 @@
 * LTI 1.3
   - [Implementing LTI 1.3 in Elixir](Implementing-LTI-1.3-in-Elixir)
   - [Torus LTI 1.3 Manual Configuration](Torus-LTI-1.3-Manual-Configuration)
+* Misc
+  - [Course Material Ingestion](Course-Ingestion)
