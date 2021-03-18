@@ -14,7 +14,10 @@
   - [Introduction](System-Design-Introduction)
   - [High-level concepts](System-Design)
   - [Miscellaneous Design Notes](Torus-Development)
-  - [Publication Model](Publication-Model)
+  - [Attempt Design](Attempt-Design)
+  - Publishing
+    - [Publication Model](Publication-Model)
+    - [Attempt Handling](Publishing-Attempt-Handling)
   - [Document Locking Approach](Document-Locking-Approach)
 * Activity SDK
   - [Overview](Activity-SDK-Overview)
