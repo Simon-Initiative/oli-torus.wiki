@@ -39,6 +39,6 @@ git checkout -b hotfix-X.Y.[Z+1] vX.Y.Z
 git push origin hotfix-X.Y.[Z+1]
 ```
 
-Hotfix branches that follow the convention `hotfix-` will automatically be packaged when pushed to remote. Once a hotfix branch is ready to be deployed, it can be tagged using the release candidate and release process outlined above.
+Hotfix branches that follow the convention `hotfix-` will automatically be packaged when pushed to remote. Once a hotfix branch is ready to be deployed, it can be tagged using the release candidate and release process outlined above. Make sure the hotfix branch is eventually merged back to master to be included in downstream development.
 
 > **Note:** Because hotfix branches are automatically packaged based on the branch name convention, there is no need to manually tag with `package` before deploying.
