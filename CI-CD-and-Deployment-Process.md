@@ -31,3 +31,14 @@ git push origin deploy-test --force
 Deployments to the production server will be initiated when a release is created with the tag formatted as `vX.Y.Z` where X.Y.Z represents a version number.
 
 > **Note:** Production deployments assume a previous build has been packaged, and therefore any commit tagged as a release must exist on the master branch or be packaged by tagging the commit with the `package` tag first.
+
+## Hotfixes
+A hotfix branch can be created using the release tag you wish to branch from. For example:
+```
+git checkout -b hotfix-X.Y.[Z+1] vX.Y.Z
+git push origin hotfix-X.Y.[Z+1]
+```
+
+Hotfix branches that follow the convention `hotfix-` will automatically be packaged when pushed to remote. Once a hotfix branch is ready to be deployed, it can be tagged using the release candidate and release process outlined above.
+
+> **Note:** Because hotfix branches are automatically packaged based on the branch name convention, there is no need to manually tag with `package` before deploying.
