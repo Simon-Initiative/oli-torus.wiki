@@ -23,6 +23,7 @@ If a release candidate is created with a tag formatted as `vX.Y.Z-rcN` where X.Y
 ### `deploy-test` Tag
 A deployment can be initiated by tagging any git ref with the `deploy-test` tag and pushing to remote. For example:
 ```
+git tag --delete deploy-test   # if the tag previously existed locally
 git tag deploy-test
 git push origin deploy-test --force
 ```
