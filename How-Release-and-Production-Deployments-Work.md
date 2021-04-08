@@ -47,6 +47,17 @@ Daemonize
 
 To learn more about these and other elixir release commands, see https://hexdocs.pm/mix/Mix.Tasks.Release.html
 
+## Attach to remote iex shell of a running instance
+```
+./oli/bin/oli remote
+```
+
+You can also execute a single command using rpc
+```
+./oli/bin/oli rpc "IO.puts(:hello)"
+```
+
+See https://hexdocs.pm/mix/Mix.Tasks.Release.html#module-one-off-commands-eval-and-rpc for more information.
 
 ## Useful Release Tasks
 
