@@ -20,6 +20,7 @@
     - [Publication Model](Publication-Model)
     - [Attempt Handling](Publishing-Attempt-Handling)
   - [Document Locking Approach](Document-Locking-Approach)
+  - [GDPR Cookie Compliance](GDPR-Cookie-compliance)
 * Activity SDK
   - [Overview](Activity-SDK-Overview)
   - [Storage Service](Activity-SDK-Storage-Service)
