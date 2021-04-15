@@ -59,10 +59,10 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
 
         1. Select **Enter URL** for the method
 
-        1. Configure the following fields with values that correspond to your torus deployment. For example, if you are hosting torus at a specific domain or in a development environment using a service such as ngrok, you will want to replace all instances of `torus.oli.cmu.edu` with your domain or ngrok address e.g. `ba7c432acd17.ngrok.io`.
+        1. Configure the following fields with values that correspond to your torus deployment. For example, if you are hosting torus at a specific domain or in a development environment using a service such as ngrok, you will want to replace all instances of `proton.oli.cmu.edu` with your domain or ngrok address e.g. `ba7c432acd17.ngrok.io`.
 
-        - **Redirect URIs:** https://torus.oli.cmu.edu/lti/launch
-        - **Developer Key JSON URL:** https://torus.oli.cmu.edu/lti/developer_key.json
+        - **Redirect URIs:** https://proton.oli.cmu.edu/lti/launch
+        - **Developer Key JSON URL:** https://proton.oli.cmu.edu/lti/developer_key.json
 
         ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/developer_key_json_url.png)
 
@@ -70,17 +70,17 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
 
     - **OPTION 2** - Manual Entry
 
-        1. Configure the following fields with values that correspond to your torus deployment. For example, if you are hosting torus at a specific domain or in a development environment using a service such as ngrok, you will want to replace all instances of `torus.oli.cmu.edu` with your domain or ngrok address e.g. `ba7c432acd17.ngrok.io`.
+        1. Configure the following fields with values that correspond to your torus deployment. For example, if you are hosting torus at a specific domain or in a development environment using a service such as ngrok, you will want to replace all instances of `proton.oli.cmu.edu` with your domain or ngrok address e.g. `ba7c432acd17.ngrok.io`.
 
         - **Key Name:** OLI Torus
-        - **Owner Email:** admin@torus.oli.cmu.edu
-        - **Redirect URIs:** https://torus.oli.cmu.edu/lti/launch
+        - **Owner Email:** admin@proton.oli.cmu.edu
+        - **Redirect URIs:** https://proton.oli.cmu.edu/lti/launch
         - **Title:** Torus
         - **Description:** Create, deliver and iteratively improve course content with Torus, through the Open Learning Initiative
-        - **Target Link URI:** https://torus.oli.cmu.edu/lti/launch
-        - **OpenID Connect Initiation Url:** https://torus.oli.cmu.edu/lti/login
+        - **Target Link URI:** https://proton.oli.cmu.edu/lti/launch
+        - **OpenID Connect Initiation Url:** https://proton.oli.cmu.edu/lti/login
         - **JWK Method:** Public JWK URL
-        - **Public JWK URL:** https://torus.oli.cmu.edu/.well-known/jwks.json
+        - **Public JWK URL:** https://proton.oli.cmu.edu/.well-known/jwks.json
         - **Placements:** Configure depending on your needs, or leave defaults
 
         ![img](https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/key_settings.png)
