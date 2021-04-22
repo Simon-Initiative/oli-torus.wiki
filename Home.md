@@ -5,7 +5,7 @@
 * Getting Started
   - [Quick Start](Quick-Start)
   - [Set up a Development Environment](Setup-Dev-Environment)
-  - [Production deployment instructions](How-Release-and-Production-Deployments-Work)
+  - [CI/CD and Production deployment instructions](CI-CD-and-Deployment-Process)
 * Process
   - [Client side coding guide](Client-side-Coding-Guide)
   - [Server side coding guide](Server-side-Coding-Guide)
