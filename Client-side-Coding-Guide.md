@@ -8,13 +8,13 @@ Each item here is categorized as either a rule (required) or a guideline (recomm
 
 All client-side code must be written in Typescript as opposed to being written directly in JavaScript. 
 
-All code must conform to the [AirBnb TypeScript Style Conventions](https://github.com/airbnb/javascript).  A `tslint` configuration exists in `assets/` directory to allow one's editor to enforce that standard.  A GitHub build step will fail for any PR that includes code that violates the standard.  The specific tslint AirBnb config that we use is [https://github.com/progre/tslint-config-airbnb](https://github.com/progre/tslint-config-airbnb)
+All code must be formatted using [Prettier](https://prettier.io) and pass [ESLint](https://eslint.org/) checks.  A GitHub build step will fail for any PR that includes code that triggers an ESLint error.
 
 ### Types
 
 Developers should leverage the TypeScript type system to model the domain as much as possible. This includes using type aliases, union and intersection types, discriminated union types, and utility types (`Partial<Type>`, `Readonly<Type>`, etc). 
 
-Developers should add TypeScript type annotations to all new code.  The `tslint` configuration will enforce this in most places. 
+Developers should add TypeScript type annotations to all new code.  
 
 Developers should use the TypeScript `type` construct over an `interface` for all cases except for when extensibility is needed. For example, a `type` cannot be used in the following:
 
