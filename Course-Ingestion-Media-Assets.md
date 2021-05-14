@@ -14,7 +14,7 @@ For internally hosted assets, Torus does several things with that media asset to
 of a course project and to enable a richer authoring experience:
 
 1. Deduplication: Upload receiving the uplaod of an asset, Torus calculates an MD5 hash and compares it all other assets of that course to prevent duplicate images from being added into the system.
-2. Cached, immutable storage: Once the asset is guaranteed to be unique, Torus stores it in AWS S3 storage, where it can be directly accessible via a URL. At this point, the asset is immutable: it cannot be updated or deleted. This is necessary to allow proper functioning
+2. Cached, immutable storage: Once the asset is guaranteed to be unique, Torus stores it in AWS S3 storage, where it can be directly accessible via a URL. At this point, the asset is immutable: it cannot be updated or deleted by a Torus end user. This is necessary to allow proper functioning
    of the Torus publication model. See the `Immutability` section below for a use case that demonstrates this importance. The S3 buckets are
    fronted by an AWS edge caching solution.
 3. Project assocation: Meta-data regarding the asset is associated with the course project, primarily to power the "Media Library"
@@ -26,7 +26,9 @@ content of the page and the activity.
 
 ## Immutability
 
-Immutability of media assets is paramount to correct delivery of a course project as that course project evolves over time. Consider the
+Immutability of media assets is paramount to correct delivery of a course project as that course project evolves over time.
+
+The lack of an immutability guarantee for externally hosted assets can cause "change leakage" problems. Consider the
 following scenario:
 
 1. An author embeds a reference to an externally hosted image in a page in their course. Perhaps the author has a blog where they have
