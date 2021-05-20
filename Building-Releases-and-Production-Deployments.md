@@ -1,3 +1,6 @@
+## Deployment Dependencies
+Torus requires nodejs 15+ to be installed on the deployment machine. If nodejs is not available in the torus path, you can use the `NODE_PATH` environment variable to configure the path.
+
 ## Building a Release
 
 Torus uses [elixir releases](https://hexdocs.pm/mix/Mix.Tasks.Release.html) for production deployments.
