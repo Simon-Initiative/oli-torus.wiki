@@ -3,7 +3,15 @@
 1. Developer performs feature work or bug fix on a branch off of `master`. 
 2. Developer opens a pull request against `master` once the work is completed. The PR should include a change to `CHANGELOG.md` summarizing the work. 
 3. Reviewer reviews the PR and either requests changes or approves.
-4. After approval, the reviewer **squashes and merges** to master, updating the commit message to provide a message that summarizes the entirety of the work item. This aggregate commit message must be prefixed with either `[BUG FIX] #123 a description` or `[FEATURE] #123 another description` where 123 is the Issue number.
+4. After approval, the reviewer **squashes and merges** to master, updating the commit message to provide a message that summarizes the entirety of the work item. This aggregate commit message must be prefixed with the change type, a description, and a reference to the pull request number. For example, `[BUG FIX] A description #123` or `[FEATURE] Another description #231`. 
+
+### Valid Change Types
+
+- `[FEATURE]`: New feature for the user
+- `[BUG FIX]`: Bug fix for an existing feature
+- `[DOCS]`: Changes purely to documentation
+- `[REFACTOR]`: Refactoring of code, no changes in functionality
+- `[CHORE]`: Updating of build infrastructure, deployment automation, etc. 
 
 [[/images/message.png]]
 
@@ -21,7 +29,7 @@ The following is an example of what the above guidelines yield in the commit his
 
 ```
 [RELEASE] v0.4.1
-[BUG FIX] #123 Restored ability to sort media items by size
-[BUG FIX] #124 Corrected position of image thumbnails within media library
-[FEATURE] #125 Added new Ordering activity type
+[BUG FIX] Restored ability to sort media items by size #324
+[BUG FIX] Corrected position of image thumbnails within media library #345
+[FEATURE] Added new Ordering activity type #346
 ```
