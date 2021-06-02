@@ -102,12 +102,17 @@ This is the ideal development environment.
 
 1. Run server tests for a specific file, watch for changes and automatically re-run tests
     ```
-    $ mix test.watch lib/some_dir/file_to_watch.ex
+    $ mix test.watch --stale --max-failures 1 --trace --seed 0 lib/some_dir/file_to_watch.ex
     ```
 
 1. Generate an html coverage report
     ```
-    $ mix test.coverage
+    $ mix coveralls.html
+    ```
+
+1. Occasionally the test database will need to be reset (e.g. if tests were cancelled partway through)
+    ```
+    $ MIX_ENV=test mix ecto.reset
     ```
 
 ## Tunneling localhost connection for LTI development
