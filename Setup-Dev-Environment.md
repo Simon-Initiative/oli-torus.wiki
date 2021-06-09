@@ -100,9 +100,14 @@ This is the ideal development environment.
     $ mix test
     ```
 
-1. Run server tests for a specific file, watch for changes and automatically re-run tests
+1. Run elixir tests for a specific file, watch for changes and automatically re-run tests
     ```
     $ mix test.watch --stale --max-failures 1 --trace --seed 0 lib/some_dir/file_to_watch.ex
+    ```
+
+    Only rerun failed tests
+    ```
+    $ mix test.watch --failed --trace --seed 0 lib/some_dir/file_to_watch.ex
     ```
 
 1. Generate an html coverage report
