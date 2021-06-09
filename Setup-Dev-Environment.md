@@ -90,12 +90,12 @@ This is the ideal development environment.
 
 > **Note**: If you are running using docker-compose as described in [**Quick Start**](Quick-Start), you can create a bash session to execute any of the following commands using `docker-compose exec app bash`
 
-1. Run client tests
+1. Run JavaScript tests
     ```
     $ cd assets && npm run test
     ```
 
-1. Run server tests
+1. Run elixir tests
     ```
     $ mix test
     ```
