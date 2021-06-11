@@ -1,26 +1,25 @@
-These instructions will set up a full development environment
-with the Torus server running directly on the host machine
-(as opposed to running within a docker image). 
+These instructions will set up a development environment
+with the Torus server running directly on the host machine.
 
-This is the ideal development environment. 
-
-## Run development server natively
+## Mostly Automated Steps 
 
 1. Install dependencies:
     - [Docker](https://www.docker.com/) and docker-compose
     - [Elixir](https://elixir-lang.org/) (`$ brew install elixir`)
-    - [Phoenix](https://www.phoenixframework.org/) (`$ mix archive.install hex phx_new 1.5.7`)
+    - [Phoenix](https://www.phoenixframework.org/) (`$ mix archive.install hex phx_new 1.5.9`)
 
-1. Optionally, use the provided `devmode.sh` script to automatically run all the following steps and get started
-   ```
-   $ sh ./devmode.sh
-   ```
+1. Run `$ sh ./devmode.sh`
 
-   Verify the configurations in oli.env are correct for your setup, or leave the defaults. For certain features
-   you will need to configure OAuth credentials for login providers and AWS credentials
-   with S3 permissions for media uploads to work properly.
+1. Run `$ mix phx.server`
 
-   Skip the remaining setup steps and use `mix phx.server` to run the server.
+1. Open your web browser to `https://localhost`.
+
+## Mostly Manual Steps
+
+1. Install dependencies:
+    - [Docker](https://www.docker.com/) and docker-compose
+    - [Elixir](https://elixir-lang.org/) (`$ brew install elixir`)
+    - [Phoenix](https://www.phoenixframework.org/) (`$ mix archive.install hex phx_new 1.5.9`)
 
 1. Create configuration env files:
     ```
@@ -83,7 +82,11 @@ This is the ideal development environment.
 
 1. Open your web browser to `https://localhost`.
 
-> **Note**: In order to sign in, you must use **https** and accept the self-signed cert browser warning to avoid CSRF issues. If you would like to provide your own cert instead of accepting the included one, simply replace `priv/ssl/localhost.crt` -or- use the localhost tunneling method below to generate a public URL with SSL enabled.
+### Notes
+
+> In order to sign in, you must use **https** and accept the self-signed cert browser warning to avoid CSRF issues. If you would like to provide your own cert instead of accepting the included one, simply replace `priv/ssl/localhost.crt` -or- use the localhost tunneling method below to generate a public URL with SSL enabled.
+
+> Docker is not a strict dependency.  We use it here to simplify the install and running of Postgres. You can choose to install and run Postgres bare-metal, but you will not be able to use the **Mostly Automated Steps** above (since the `./devmode.sh` script depends on Docker).
 
 
 ## Running Tests
