@@ -8,11 +8,11 @@ with the Torus server running directly on the host machine.
     - [Elixir](https://elixir-lang.org/) (`$ brew install elixir`)
     - [Phoenix](https://www.phoenixframework.org/) (`$ mix archive.install hex phx_new 1.5.9`)
 
-1. Run `$ sh ./devmode.sh`
-
 1. Clone this repository `$ git clone https://github.com/Simon-Initiative/oli-torus`
 
-1. From the `oli-torus` directory run `$ mix phx.server`
+1. Run `$ sh ./devmode.sh`
+
+1. Run `$ mix phx.server`
 
 1. Open your web browser to `https://localhost`.
 
