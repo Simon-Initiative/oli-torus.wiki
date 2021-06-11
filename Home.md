@@ -3,7 +3,7 @@
 ## Documentation
 
 - Getting Started
-  - [As an end user](Quick-Start)
+  - [As an end user](Getting-Started-As-a-New-User)
   - [As a developer](Setup-Dev-Environment)
 - Process
   - [Client side coding guide](Client-side-Coding-Guide)
