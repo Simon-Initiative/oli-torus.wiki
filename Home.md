@@ -3,14 +3,14 @@
 ## Documentation
 
 - Getting Started
-  - [Quick Start](Quick-Start)
-  - [Set up a Development Environment](Setup-Dev-Environment)
-  - [CI/CD and Production deployment instructions](CI-CD-and-Deployment-Process)
+  - [As an end user](Quick-Start)
+  - [As a developer](Setup-Dev-Environment)
 - Process
   - [Client side coding guide](Client-side-Coding-Guide)
   - [Server side coding guide](Server-side-Coding-Guide)
   - [Pull Request template](PR-Template)
-  - [Changelog and related processes](Core-Team-Development-Processes)
+  - [Changelog and related processes](Core-Team-Development-Processes)  
+  - [CI/CD and Production deployment instructions](CI-CD-and-Deployment-Process)
 - System Design
   - [Introduction](System-Design-Introduction)
   - [High-level concepts](System-Design)
