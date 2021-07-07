@@ -117,9 +117,9 @@ with the Torus server running directly on the host machine.
     $ mix test.watch --failed --trace --seed 0 lib/some_dir/file_to_watch.ex
     ```
 
-    Using fswatch, re-run only the test files that have changed as well as the tests that have gone stale due to changes in lib
+    Using fswatch, re-run only the test files that have changed as well as the tests that have gone stale due to changes in lib and pause on any failures
     ```
-    $ fswatch lib test | mix test --listen-on-stdin --stale --seed 0 --trace
+    $ fswatch lib test | mix test --listen-on-stdin --stale --seed 0 --trace --max-failures 1
     ```
 
 1. Generate an html coverage report
