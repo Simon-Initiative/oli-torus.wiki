@@ -26,7 +26,6 @@ vi ./oli.env
 Configure Environment (**REQUIRED** before running any eval or iex commands)
 ```
 set -a; source ./oli.env
-
 ```
 
 Initialize Database
