@@ -30,7 +30,7 @@ set -a; source ./oli.env
 
 Initialize Database
 ```
-./oli/bin/oli eval "Oli.ReleaseTasks.reset()"
+./oli/bin/oli eval "Oli.ReleaseTasks.setup()"
 ```
 
 Start
