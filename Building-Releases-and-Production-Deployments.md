@@ -5,21 +5,10 @@ Torus requires nodejs 15+ to be installed on the deployment machine. If nodejs i
 
 Torus uses [elixir releases](https://hexdocs.pm/mix/Mix.Tasks.Release.html) for production deployments.
 
-To create a release, execute the following:
+A release can be created by executing the following script. This will compile a release for the system architecture in which it is executed:
 ```
-mix local.hex --force
-mix local.rebar --force
-mix archive.install hex phx_new 1.5.9
-
-mix deps.get --only prod
-MIX_ENV=prod mix compile
-
-yarn --cwd ./assets
-npm run deploy --prefix ./assets
-npm run deploy-node --prefix ./assets
-mix phx.digest
-
-MIX_ENV=prod mix release
+RELEASE_SHA=$(git rev-parse --short HEAD)
+.github/actions/phoenix-builder/entrypoint.sh $RELEASE_SHA
 ```
 
 You'll find the created release under `_build/prod/rel/oli`
@@ -29,9 +18,20 @@ execute predefined release tasks as well as start/stop/daemonize the app. To per
 though, you must first configure it using oli.env and then export those configurations to the current
 shell environment
 
-Configure Environment (**REQUIRED** before running any of the following)
+Create configuration file. Copy examples from [oli.example.env](https://github.com/Simon-Initiative/oli-torus/blob/master/oli.example.env). Make sure to set DATABASE_URL and other variables required for production.
+```
+vi ./oli.env
+```
+
+Configure Environment (**REQUIRED** before running any eval or iex commands)
 ```
 set -a; source ./oli.env
+
+```
+
+Initialize Database
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.reset()"
 ```
 
 Start
