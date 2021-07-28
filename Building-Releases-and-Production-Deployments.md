@@ -1,4 +1,9 @@
 ## Deployment Dependencies
+
+### PostgreSQL Database
+A running instance of PostgreSQL 9 or later. The configured user must have database create permissions for initial setup. Alternatively, the database can be manually created and use the `Oli.ReleaseTasks.migrate_and_seed()` command instead of `Oli.ReleaseTasks.setup()` in the instructions below.
+
+### NodeJS
 Torus requires nodejs 15+ to be installed on the deployment machine. If nodejs is not available in the torus path, you can use the `NODE_PATH` environment variable to configure the path.
 
 ## Building a Release
