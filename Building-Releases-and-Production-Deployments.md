@@ -9,13 +9,14 @@ To create a release, execute the following:
 ```
 mix local.hex --force
 mix local.rebar --force
-mix archive.install hex phx_new 1.5.1
+mix archive.install hex phx_new 1.5.9
 
 mix deps.get --only prod
 MIX_ENV=prod mix compile
 
-npm install --prefix ./assets
+yarn --cwd ./assets
 npm run deploy --prefix ./assets
+npm run deploy-node --prefix ./assets
 mix phx.digest
 
 MIX_ENV=prod mix release
