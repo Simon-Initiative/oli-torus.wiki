@@ -40,6 +40,10 @@ git checkout -b hotfix-X.Y.[Z+1] vX.Y.Z
 git push origin hotfix-X.Y.[Z+1]
 ```
 
-Hotfix branches that follow the convention `hotfix-` will automatically be packaged when pushed to remote. Once a hotfix branch is ready to be deployed, it can be tagged using the release candidate and release process outlined above. Make sure the hotfix branch is eventually merged back to master to be included in downstream development.
+Once the hotfix branch is created, it will essentially act as the master branch to land all bug fixes and enhancements that are intended to be included in the hotfix.
+
+When a hotfix branch is ready to be deployed, it can be tagged using the **Release Candidate** and **Deployment Process** outlined above. Hotfix branches that follow the convention `hotfix-` will automatically be packaged when pushed to remote, just like master. Make sure to wait for the package step to complete before creating a release, or else the deployment will fail.
 
 > **Note:** Because hotfix branches are automatically packaged based on the branch name convention, there is no need to manually tag with `package` before deploying.
+
+Finally, make sure the hotfix branch is eventually merged back to master to be included in downstream development. To do this easily, create a new branch from the hotfix branch called `integrate-X.Y.Z` (the name here is not necessarily important, but just servers as an example). Then pull `master` into this integration branch. Once any/all merge conflicts are resolved, open a PR against master.
