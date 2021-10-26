@@ -118,3 +118,12 @@ Environment="PORT=80"
 ## SSL Certificates
 
 We recommend you run torus behind a proxy that support SSL termination and use that to manage SSL certificates. For convenience, a default certificate is provided by torus for development mode only but it is self-signed and therefore will show browser warnings when used.
+
+## AppSignal
+APM for Ruby, Elixir & Node.js that includes error, performance, host, dashboards, anomalies and uptime monitoring. By default it is disabled and is not required for application to run. However, you can choose to activate AppSignal by adding the following ENV variables:
+```
+APPSIGNAL_OTP_APP="oli"
+APPSIGNAL_PUSH_API_KEY="your-push-api-key"
+APPSIGNAL_APP_NAME="Torus"
+APPSIGNAL_APP_ENV="prod"
+```
