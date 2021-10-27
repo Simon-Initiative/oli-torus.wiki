@@ -32,7 +32,7 @@
   - [Bulk Operations Support](Activity-SDK-Bulk-Operations)
 - LTI 1.3
   - [Implementing LTI 1.3 in Elixir](Implementing-LTI-1.3-in-Elixir)
-  - [Torus LTI 1.3 Manual Configuration](Torus-LTI-1.3-Manual-Configuration)
+  - [Torus LTI 1.3 Configuration](Torus-LTI-1.3-Configuration)
 - Course Material Ingestion
   - [Overview](Course-Ingestion)
   - [Media Assets](Course-Ingestion-Media-Assets)
