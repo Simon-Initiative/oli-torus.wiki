@@ -69,6 +69,11 @@ See https://hexdocs.pm/mix/Mix.Tasks.Release.html#module-one-off-commands-eval-a
 
 ## Useful Release Tasks
 
+All of the following tasks require environment configs before running:
+```
+set -a; source ./oli.env
+```
+
 ### Initial setup
 Create, migrate, and seed the database
 ```
