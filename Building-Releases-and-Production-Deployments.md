@@ -69,6 +69,12 @@ See https://hexdocs.pm/mix/Mix.Tasks.Release.html#module-one-off-commands-eval-a
 
 ## Useful Release Tasks
 
+### Initial setup
+Create, migrate, and seed the database
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.setup"
+```
+
 ### Migrate the database
 ```
 ./oli/bin/oli eval "Oli.ReleaseTasks.migrate"
@@ -87,7 +93,7 @@ See https://hexdocs.pm/mix/Mix.Tasks.Release.html#module-one-off-commands-eval-a
 ./oli/bin/oli eval "Oli.ReleaseTasks.reset(%{ force: true })"
 ```
 
-Other tasks defined in lib/oli/release.ex are also accessible in this way. You can also add more tasks to this file as needed.
+Other tasks defined in `lib/oli/release.ex` are also accessible in this way.
 
 ## Systemd and autostart on reboot
 
