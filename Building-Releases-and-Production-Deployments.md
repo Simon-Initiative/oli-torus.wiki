@@ -75,12 +75,13 @@ set -a; source ./oli.env
 ```
 
 ### Initial setup
-Create, migrate, and seed the database
+Create, migrate, and seed the database before first run
 ```
 ./oli/bin/oli eval "Oli.ReleaseTasks.setup"
 ```
 
 ### Migrate the database
+After a new release is deployed, it is a good idea to run this task to apply any migrations
 ```
 ./oli/bin/oli eval "Oli.ReleaseTasks.migrate"
 ```
