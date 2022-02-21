@@ -12,7 +12,7 @@ Torus requires a few services that are necessary for it to run, the setup of whi
 2. S3-Compliant bucket (e.g. AWS S3, Backblaze B2, Self-hosted MinIO), public read-accessible
    - Torus will need the **Access Key ID** and the **Secret Access Key** for writable access
    - Access: **Public**, Block *all* public access: **Off**
-   - Bucket Policy: (be sure to replace `<bucket_name>` with the name of your bucket)
+   - Bucket Policy: (replace `<bucket_name>` with the name of your bucket)
      ```
      {
          "Version": "2012-10-17",
