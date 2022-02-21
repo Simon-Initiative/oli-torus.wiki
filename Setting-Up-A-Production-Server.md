@@ -7,9 +7,9 @@ If this all seems a bit technical and you just want to use or try out Torus with
 
 Torus requires a few services that are necessary for it to run, the setup of which however is mostly outside the scope of this guide. The following list outlines these prerequisite services and how they should be configured for Torus:
 
-1. VPS (e.g. AWS, Azure, DigitalOcean) or self-hosted linux server with SSH access
+1. VPS (e.g. AWS, Azure, DigitalOcean, Self-hosted) linux server with SSH access
    * Torus requires NodeJS 15+ to be installed on the deployment machine. If `node` is not available in the torus path, you can use the `NODE_PATH` environment variable to configure the path.
-2. S3-Compliant bucket (e.g. AWS, B2, MinIO), public read-accessible
+2. S3-Compliant bucket (e.g. AWS S3, Backblaze B2, Self-hosted MinIO), public read-accessible
    - Torus will need the **Access Key ID** and the **Secret Access Key** for writable access
    - Access: **Public**, Block *all* public access: **Off**
    - Bucket Policy:
