@@ -9,8 +9,41 @@ Torus requires a few services that are necessary for it to run, the setup of whi
 
 1. VPS (e.g. AWS, Azure, DigitalOcean) or self-hosted linux server with SSH access
    * Torus requires NodeJS 15+ to be installed on the deployment machine. If `node` is not available in the torus path, you can use the `NODE_PATH` environment variable to configure the path.
-2. AWS S3 bucket, publicly read-accessible
-   - Torus will need the **Access Key ID** and the **Secret Access Key**
+2. AWS S3 bucket, public read-accessible
+   - Torus will need the **Access Key ID** and the **Secret Access Key** for writable access
+   - Access: **Public**, Block *all* public access: **Off**
+   - Bucket Policy:
+     ```
+     {
+         "Version": "2012-10-17",
+         "Statement": [
+             {
+                 "Sid": "PublicRead",
+                 "Effect": "Allow",
+                 "Principal": "*",
+                 "Action": "s3:GetObject",
+                 "Resource": "arn:aws:s3:::bucket_name/*"
+             }
+         ]
+     }
+     ```
+   - Cross-origin resource sharing (CORS):
+     ```
+     [
+         {
+             "AllowedHeaders": [
+                 "*"
+             ],
+             "AllowedMethods": [
+                 "GET"
+             ],
+             "AllowedOrigins": [
+                 "*"
+             ],
+             "ExposeHeaders": []
+         }
+     ]
+     ```
 3. Postgres 9 or later, network accessible from the VPS/server
    - Torus will need a database **db_username** and **db_password** to access the database. In order to programmatically initialize the database this user should have database create permissions.
 
