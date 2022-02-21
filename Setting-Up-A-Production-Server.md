@@ -143,3 +143,62 @@ set -a; source ./oli.env
 ```
 ./oli/bin/oli start
 ```
+
+# HAProxy Configuration and SSL
+
+Torus can either be configured to terminate SSL certificates or can be hosted behind a proxy. The most flexible solution is to configure Torus behind a proxy using the `HTTP_PORT` config set to whichever port you intend to point to from your proxy. You can also [setup LetsEncrypt certbot](https://www.digitalocean.com/community/tutorials/how-to-secure-haproxy-with-let-s-encrypt-on-centos-7) to automatically renew SSL certificates before they expire. For example, with `HTTP_PORT=8080` set in `oli.env`, your HAProxy haproxy.cfg might look something like this:
+
+```
+global
+    # SSL options
+    ssl-default-bind-ciphers AES256+EECDH:AES256+EDH:!aNULL;
+    tune.ssl.default-dh-param 4096
+
+defaults
+    mode http
+    timeout connect 5000ms
+    timeout client 50000ms
+    timeout server 50000ms
+    option forwardfor
+
+    # never fail on address resolution
+    default-server init-addr last,libc,none
+
+frontend http
+    bind *:80
+    mode http
+
+    # if this is an ACME request to proof the domain owner, then redirect to certbot server
+    acl is_acme_challenge path_beg -i /.well-known/acme-challenge/
+
+    redirect scheme https code 301 if !is_acme_challenge !{ ssl_fc }
+
+    use_backend letsencrypt if is_acme_challenge
+
+frontend https
+    bind *:443 ssl crt /etc/haproxy/certs/ no-sslv3 no-tls-tickets no-tlsv10 no-tlsv11
+    http-response set-header Strict-Transport-Security "max-age=16000000; includeSubDomains; preload;"
+
+    acl no_server nbsrv(www) lt 1
+    use_backend maintenance if no_server
+
+    default_backend www
+
+backend letsencrypt
+    server letsencrypt 127.0.0.1:54321
+
+backend www
+    server www 127.0.0.1:8080 check
+    http-request add-header X-Forwarded-Proto https if { ssl_fc }
+
+```
+
+# Firewall Configuration
+
+If your server has a firewall, be sure to open the required ports. If using HAProxy, these will probably be 80/tcp and 443/tcp. If using a load balancer and you have `HTTP_PORT` configured, then that should be the port you expose.
+
+For example, on Amazon Linux 2/RHEL 7
+```
+sudo firewall-cmd --zone=public --add-port=80/tcp --add-port=443/tcp --permanent 
+sudo firewall-cmd --reload
+```
