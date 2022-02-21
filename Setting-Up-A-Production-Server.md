@@ -20,7 +20,7 @@ Torus requires a few services that are necessary for it to run, the setup of whi
 Once you have provisioned a linux server, it is recommended you set up a specific user and directory from which to deploy Torus. This guide will assume a user `torus` and a directory `/torus` from where the app will be deployed.
 
 ## Configuration
-Get started by opening an SSH session and configuring Torus in `/torus` by creating a new `oli.env` file. This file will define the necessary configs for torus to run and can also be used to modify various other aspects of the system. Make sure to replace any values in <brackets> below. At a minimum, this file should contain:
+Get started by opening an SSH session and configuring Torus in `/torus` by creating a new `oli.env` file. This file will define the necessary configs for torus to run and can also be used to modify various other aspects of the system. Make sure to replace any values in `<brackets>` below. At a minimum, this file should contain:
 ```
 ## default administrator
 ADMIN_EMAIL=<admin@example.edu>
