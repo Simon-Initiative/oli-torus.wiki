@@ -9,9 +9,9 @@ Torus requires a few services that are necessary for it to run, the setup of whi
 
 1. VPS (e.g. AWS, Azure, DigitalOcean) or self-hosted linux server with SSH access
 2. AWS S3 bucket, publicly read-accessible
-   - Torus will need the *Access Key ID* and the *Secret Access Key*
-3. Postgres 9+ database, network accessible from the VPS/serverx
-   - Torus will need a database *username* and *password* to access the database. In order to programmatically initialize the database this user should have database create permissions.
+   - Torus will need the **Access Key ID** and the **Secret Access Key**
+3. Postgres 9+ database, network accessible from the VPS/server
+   - Torus will need a database **username** and **password** to access the database. In order to programmatically initialize the database this user should have database create permissions.
 
 
 # Getting Started
