@@ -146,7 +146,7 @@ set -a; source ./oli.env
 
 # HAProxy Configuration and SSL
 
-Torus can either be configured to terminate SSL certificates or can be hosted behind a proxy. The most flexible solution is to configure Torus behind a proxy using the `HTTP_PORT` config set to whichever port you intend to point to from your proxy. You can also [setup LetsEncrypt certbot](https://www.digitalocean.com/community/tutorials/how-to-secure-haproxy-with-let-s-encrypt-on-centos-7) to automatically renew SSL certificates before they expire. For example, with `HTTP_PORT=8080` set in `oli.env`, your HAProxy haproxy.cfg might look something like this:
+Torus can either be configured to terminate SSL certificates using `SSL_CERT_PATH ` and `SSL_KEY_PATH ` or can be hosted behind a proxy. The most flexible and straightforward solution is to configure Torus behind a proxy using the `HTTP_PORT` config set to whichever port you intend to point to from your proxy. You can also [setup LetsEncrypt certbot](https://www.digitalocean.com/community/tutorials/how-to-secure-haproxy-with-let-s-encrypt-on-centos-7) to automatically renew SSL certificates before they expire. For example, with `HTTP_PORT=8080` set in `oli.env`, your HAProxy `haproxy.cfg` might look something like this:
 
 ```
 global
@@ -195,7 +195,7 @@ backend www
 
 # Firewall Configuration
 
-If your server has a firewall, be sure to open the required ports. If using HAProxy, these will probably be 80/tcp and 443/tcp. If using a load balancer and you have `HTTP_PORT` configured, then that should be the port you expose.
+If your server has a firewall, be sure to open the necessary tcp ports. If using HAProxy, these will probably be 80/tcp and 443/tcp. If using a load balancer and you have `HTTP_PORT` configured, then that should be the port you expose.
 
 For example, on Amazon Linux 2/RHEL 7
 ```
