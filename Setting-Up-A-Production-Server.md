@@ -16,7 +16,7 @@ Torus requires a few services that are necessary for it to run, the setup of whi
 
 # Getting Started
 
-## Torus user and directory
+## Torus User and Directory
 Once you have provisioned a linux server, it is recommended you set up a specific user and directory from which to deploy Torus. This guide will assume a user `torus` and a directory `/torus` from where the app will be deployed.
 
 ## Configuration
@@ -73,11 +73,11 @@ RECAPTCHA_PRIVATE_KEY=<your_recaptcha_private_key>
 ```
 For more configuration variables, see [oli.example.env](https://github.com/Simon-Initiative/oli-torus/blob/master/oli.example.env).
 
-# Deploying a Torus release
+# Deploying a Torus Release
 
 Torus releases are built automatically on each new commit to master. These releases are built specifically for Amazon Linux 2, but torus can also be built for any other platform using the [Building Releases and Production Deployments](https://github.com/Simon-Initiative/oli-torus/wiki/Building-Releases-and-Production-Deployments) guide.
 
-## Using a Prebuilt Release (recommended)
+## Using a Prebuilt Release (Recommended)
 1. Download a prebuilt release by first identifying the version number and first 7 digits of the release SHA you wish to deploy. These can be found on the [releases page](https://github.com/Simon-Initiative/oli-torus/releases) on the left side of each release (recommended), or alternatively for unstable bleeding-edge builds the [master commit history](https://github.com/Simon-Initiative/oli-torus/commits/master) can be used in combination with whichever version is set in mix.exs for that particular commit.
    ```
    RELEASE_VERSION=0.18.3
