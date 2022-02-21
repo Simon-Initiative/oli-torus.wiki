@@ -1,5 +1,5 @@
 # Overview
-There are many ways to structure your own instance of Torus in a production setting. This guide will outline a simple, single-app server method for getting a production instance of torus up-and-running on a linux environment of your choice. These instructions are geared specifically for an Amazon Linux 2/RHEL 7 linux machine, but should be easily adaptable to other distros such as Debian or Ubuntu.
+There are many ways to structure your own instance of Torus in a production setting. This guide will outline a simple, single-app server method for getting a production instance of torus up-and-running on a linux environment of your choice. These instructions are geared specifically for and tested on Amazon Linux 2/RHEL 7 linux machine, but should be easily adaptable to other distros such as Debian or Ubuntu.
 
 If this all seems a bit technical and you just want to use or try out Torus without maintaining all the infrastructure, check out the Open Learning Initiative's production instance at [proton.oli.cmu.edu](https://proton.oli.cmu.edu) where you can easily get started by creating an authoring account for free.
 
