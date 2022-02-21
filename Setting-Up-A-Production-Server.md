@@ -79,11 +79,33 @@ Torus releases are built automatically on each new commit to master. These relea
 
 ## Using a Prebuilt Release with Amazon Linux 2/RHEL (Recommended)
 1. Download a prebuilt release by first identifying the version number and first 7 digits of the release SHA you wish to deploy. These can be found on the [releases page](https://github.com/Simon-Initiative/oli-torus/releases) on the left side of each release (recommended), or alternatively for unstable bleeding-edge builds the [master commit history](https://github.com/Simon-Initiative/oli-torus/commits/master) can be used in combination with whichever version is set in mix.exs for that particular commit.
-   ```
-   RELEASE_VERSION=0.18.3
-   RELEASE_SHA=c9d615b
-   
-   # fetch the release package from the official torus builds S3 bucket
-   curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip -o 
-   oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip
-   ```
+```
+RELEASE_VERSION=0.18.3
+RELEASE_SHA=c9d615b
+
+# fetch the release package from the official torus builds S3 bucket
+curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip -o 
+oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip
+
+# unzip release
+unzip $BUILD_NAME.zip -d oli
+chmod -R +x ./oli
+
+# cleanup release zip
+rm -rf ./$BUILD_NAME.zip
+```
+
+2. Import configs
+```
+set -a; source ./oli.env
+```
+
+3. Initialize the Database
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.setup()"
+```
+
+4. Start Torus
+```
+./oli/bin/oli start
+```
