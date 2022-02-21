@@ -78,7 +78,7 @@ HTTP_PORT=80
 ## Database url with credentials
 DATABASE_URL=ecto://<db_username>:<db_password>@postgres/oli
 
-## Email sending (required for production and dev)
+## Email sending
 EMAIL_FROM_NAME="OLI Torus"
 EMAIL_FROM_ADDRESS="no-reply@example.edu"
 EMAIL_REPLY_TO=<admin@example.edu>
@@ -88,7 +88,7 @@ AWS_ACCESS_KEY_ID=<your_aws_access_key>
 AWS_SECRET_ACCESS_KEY=<your_aws_secret_access_key>
 AWS_REGION=<your_aws_region>
 
-## S3 compatable storage service config used for storing and serving media (required for production and dev)
+## S3 storage service config used for storing and serving media
 S3_MEDIA_BUCKET_NAME=<your_s3_media_bucket_name>
 MEDIA_URL=<your_s3_media_bucket_url.s3.amazonaws.com>
 
