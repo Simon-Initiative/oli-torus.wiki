@@ -8,6 +8,7 @@ If this all seems a bit technical and you just want to use or try out Torus with
 Torus requires a few services that are necessary for it to run, the setup of which however is mostly outside the scope of this guide. The following list outlines these prerequisite services and how they should be configured for Torus:
 
 1. VPS (e.g. AWS, Azure, DigitalOcean) or self-hosted linux server with SSH access
+   * Torus requires nodejs 15+ to be installed on the deployment machine. If nodejs is not available in the torus path, you can use the NODE_PATH environment variable to configure the path.
 2. AWS S3 bucket, publicly read-accessible
    - Torus will need the **Access Key ID** and the **Secret Access Key**
 3. Postgres 9+ database, network accessible from the VPS/server
@@ -41,7 +42,7 @@ HOST=<torus.example.edu>
 ## public url
 HTTP_PORT=80
 
-## Database url with credentials (required for production only)
+## Database url with credentials
 DATABASE_URL=ecto://<db_username>:<db_password>@postgres/oli
 
 ## Email sending (required for production and dev)
@@ -49,7 +50,7 @@ EMAIL_FROM_NAME="OLI Torus"
 EMAIL_FROM_ADDRESS="no-reply@example.edu"
 EMAIL_REPLY_TO=<admin@example.edu>
 
-## Amazon AWS services (required for production and dev)
+## Amazon AWS S3 and SES email services
 AWS_ACCESS_KEY_ID=<your_aws_access_key>
 AWS_SECRET_ACCESS_KEY=<your_aws_secret_access_key>
 AWS_REGION=<your_aws_region>
