@@ -24,7 +24,7 @@ Stop the server
 ./oli/bin/oli stop
 ```
 
-unzip the release
+Prepare the release
 ```
 # remove old deployment, if one exists
 rm -rf ./oli/
