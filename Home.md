@@ -5,6 +5,9 @@
 - Getting Started
   - [As an end user](Getting-Started-As-a-New-User)
   - [As a developer](Setup-Dev-Environment)
+  - [As a self-hosted instance](Setting-Up-a-Production-Server)
+- Releases
+  - [Building releases for production deployments](Building-Releases-for-Production-Deployments)
 - Process
   - [Client side coding guide](Client-side-Coding-Guide)
   - [Server side coding guide](Server-side-Coding-Guide)
