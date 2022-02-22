@@ -45,10 +45,11 @@ Torus requires a few services that are necessary for it to run, the setup of whi
      ]
      ```
 3. Postgres 9 or later, network accessible from the VPS/server
-   - Torus will need a database **db_username** and **db_password** to access the database. In order to programmatically initialize the database this user should have database create permissions.
+   - Torus will need a database **db_username** and **db_password** to access the database.
+   - The configured user must have database create permissions for initial setup. Alternatively, the database can be manually created and use the `Oli.ReleaseTasks.migrate_and_seed()` command instead of `Oli.ReleaseTasks.setup()` in the instructions below.
 
 
-# Getting Started
+# Initial Setup
 
 ## Torus User and Directory
 Once you have provisioned a linux server, it is recommended you set up a specific user and directory from which to deploy Torus. This guide will assume a user `torus` and a directory `/torus` from where the app will be deployed.
@@ -107,7 +108,7 @@ RECAPTCHA_PRIVATE_KEY=<your_recaptcha_private_key>
 ```
 For more configuration variables, see [oli.example.env](https://github.com/Simon-Initiative/oli-torus/blob/master/oli.example.env).
 
-# Deploying a Torus Release
+## Deploying a release
 
 Torus releases are built automatically on each new commit to master. These prebuilt releases are created specifically for Amazon Linux 2, but Torus can also be built for any other platform using the [Building Releases and Production Deployments](https://github.com/Simon-Initiative/oli-torus/wiki/Building-Releases-and-Production-Deployments) guide and continuing at Step 2.
 
@@ -144,7 +145,91 @@ set -a; source ./oli.env
 ./oli/bin/oli start
 ```
 
-# HAProxy Configuration and SSL
+## Command Reference
+
+Start
+```
+./oli/bin/oli start
+```
+
+Stop
+```
+./oli/bin/oli stop
+```
+
+Daemonize
+```
+./oli/bin/oli daemon
+```
+
+To learn more about these and other elixir release commands, see https://hexdocs.pm/mix/Mix.Tasks.Release.html
+
+## Attach to Remote iex Shell
+This will open a remote iex shell in a running instance
+```
+./oli/bin/oli remote
+```
+
+You can also execute a single command using rpc
+```
+./oli/bin/oli rpc "IO.puts(:hello)"
+```
+
+**NOTE:** Since all Torus modules are available and any public function can be executed, be sure to take care in which functions you call so that you do not put the system into an unstable state. Try to avoid calls that involve the database but if necessary, be sure the function you are calling utilizes transactions in case of failure.
+
+See https://hexdocs.pm/mix/Mix.Tasks.Release.html#module-one-off-commands-eval-and-rpc for more information.
+
+# Useful Release Tasks
+
+## IMPORTANT - RUN THIS BEFORE RUNNING ANY TASK
+
+All of the following tasks require environment configs before running:
+```
+set -a; source ./oli.env
+```
+
+### Initial setup
+Create, migrate, and seed the database before first run
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.setup"
+```
+
+### Seed the database
+After a new release is deployed, it is a good idea to run this task to apply any migrations
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.seed"
+```
+
+### Migrate the database
+After a new release is deployed, it is a good idea to run this task to apply any migrations
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.migrate"
+```
+
+### Rollback a database migration
+After a new release is deployed, it is a good idea to run this task to apply any migrations
+```
+./oli/bin/oli eval "Oli.ReleaseTasks.rollback(:oli, "<migration_version_to_rollback_to>")"
+```
+
+### Reset the database
+
+```
+############################################################################################
+## WARNING! The following command will wipe all data in the database. Please use caution! ##
+############################################################################################
+## reset the database (requires interactive confirmation)
+./oli/bin/oli eval "Oli.ReleaseTasks.reset()"
+
+## reset the database (no interactive confirmation for scripting purposes, you better know what you are doing)
+./oli/bin/oli eval "Oli.ReleaseTasks.reset(%{ force: true })"
+```
+
+Other tasks defined in `lib/oli/release.ex` are also accessible in this way.
+
+# HAProxy Configuration and SSL Certificates
+
+It is recommended you run torus behind a load balancer or proxy that supports SSL termination and use that to manage SSL certificates. For convenience, a default certificate is provided by torus for development mode only but it is self-signed and therefore will show browser warnings when used.
 
 Torus can either be configured to terminate SSL certificates using `SSL_CERT_PATH ` and `SSL_KEY_PATH ` or can be hosted behind a proxy. The most flexible and straightforward solution is to configure Torus behind a proxy using the `HTTP_PORT` config set to whichever port you intend to point to from your proxy. You can also [setup LetsEncrypt certbot](https://www.digitalocean.com/community/tutorials/how-to-secure-haproxy-with-let-s-encrypt-on-centos-7) to automatically renew SSL certificates before they expire. For example, with `HTTP_PORT=8080` set in `oli.env`, your HAProxy `haproxy.cfg` might look something like this:
 
@@ -195,10 +280,45 @@ backend www
 
 # Firewall Configuration
 
-If your server has a firewall, be sure to open the necessary tcp ports. If using HAProxy, these will probably be 80/tcp and 443/tcp. If using a load balancer and you have `HTTP_PORT` configured, then that should be the port you expose.
+If your server has a firewall, be sure to open the necessary tcp ports. If using HAProxy, these will probably be `80/tcp` and `443/tcp`. If using a load balancer and you have `HTTP_PORT` configured, then that should be the port you expose.
 
 For example, on Amazon Linux 2/RHEL 7
 ```
 sudo firewall-cmd --zone=public --add-port=80/tcp --add-port=443/tcp --permanent 
 sudo firewall-cmd --reload
+```
+
+# Systemd and autostart on reboot
+
+You may want to configure torus as a systemd service to take full advantage of automatic start on reboot, logging, and other facilities.
+
+Here is an example of `/etc/systemd/system/torus.service` configured as a systemd service
+```
+[Unit]
+Description=torus
+
+[Service]
+ExecStart=/app/oli/bin/oli start
+ExecStop=/app/oli/bin/oli stop
+
+
+[Install]
+WantedBy=multi-user.target
+```
+
+This will also require a duplicate of oli.env config file in `/etc/systemd/system/torus.service.d/torusenv.conf` in the format:
+```
+[Service]
+Environment="HOST=mydomain.example.edu"
+Environment="PORT=80"
+
+```
+
+# AppSignal
+APM for Ruby, Elixir & Node.js that includes error, performance, host, dashboards, anomalies and uptime monitoring. By default it is disabled and is not required for application to run. However, you can choose to activate AppSignal by adding the following ENV variables:
+```
+APPSIGNAL_OTP_APP="oli"
+APPSIGNAL_PUSH_API_KEY="your-push-api-key"
+APPSIGNAL_APP_NAME="Torus"
+APPSIGNAL_APP_ENV="prod"
 ```
