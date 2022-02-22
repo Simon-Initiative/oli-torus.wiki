@@ -1,3 +1,15 @@
+## Using a Prebuilt Release (Recommended)
+Torus releases are built automatically with each new commit to master and uploaded to the public S3 bucket `oli-torus-releases`. These prebuilt releases are created specifically for Amazon Linux 2, but Torus can also be built for any other platform using the [Building a Release](#Building-a-Release) guide below. To download a prebuilt release, start by first identifying the version number and first 7 digits of the release SHA you wish to deploy. These can be found on the [releases page](https://github.com/Simon-Initiative/oli-torus/releases) on the left side of each release (recommended), or alternatively for unstable bleeding-edge builds the [master commit history](https://github.com/Simon-Initiative/oli-torus/commits/master) can be used in combination with whichever version is set in mix.exs for that particular commit.
+
+```
+RELEASE_VERSION=0.18.3
+RELEASE_SHA=c9d615b
+
+# fetch the release package from the official torus builds S3 bucket
+curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip -o 
+oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip
+```
+
 ## Building a Release
 
 Torus recommends using [elixir releases](https://hexdocs.pm/mix/Mix.Tasks.Release.html) for production deployments.
