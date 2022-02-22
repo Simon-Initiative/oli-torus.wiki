@@ -181,7 +181,7 @@ See https://hexdocs.pm/mix/Mix.Tasks.Release.html#module-one-off-commands-eval-a
 
 # Useful Release Tasks
 
-## IMPORTANT - RUN THIS BEFORE RUNNING ANY TASK
+**\*\*\*IMPORTANT - RUN THIS BEFORE RUNNING ANY TASK\*\*\***
 
 All of the following tasks require environment configs before running:
 ```
@@ -225,7 +225,7 @@ After a new release is deployed, it is a good idea to run this task to apply any
 ./oli/bin/oli eval "Oli.ReleaseTasks.reset(%{ force: true })"
 ```
 
-Other tasks defined in `lib/oli/release.ex` are also accessible in this way.
+Other public functions defined in [lib/oli/release.ex](https://github.com/Simon-Initiative/oli-torus/blob/master/lib/oli/release.ex) are also available as tasks in this way.
 
 # HAProxy Configuration and SSL Certificates
 
