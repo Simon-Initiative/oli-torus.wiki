@@ -11,7 +11,7 @@ RELEASE_SHA=$(git rev-parse --short HEAD)
 You'll find the newly built release under `_build/prod/rel/oli`. This can be zipped and deployed however you see fit (e.g. sftp, S3 and curl, etc.). The release will contain all the necessary binaries to run Torus including the Erlang RunTime System and the BEAM virtual machine except for NodeJS, which is expected to be installed on the target and available in the torus user's `PATH`. For more information on setting up a production environment, refer to the [Setting Up a Production Server](https://github.com/Simon-Initiative/oli-torus/wiki/Setting-Up-A-Production-Server) guide.
 
 Once a release has been created and deployed to the target machine where you intend to run it, you can
-execute predefined [release commands including start/stop/daemonize the app](Setting-Up-a-Production-Server#command-reference).
+execute predefined [release commands] (Setting-Up-a-Production-Server#command-reference) to start/stop/daemonize the app.
 To perform any of these though, you must first source the `oli.env` configuration into the current shell to configure the environment.
 
 Configure Environment (**REQUIRED** before running any eval or iex commands)
