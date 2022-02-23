@@ -6,8 +6,7 @@ RELEASE_VERSION=0.18.3
 RELEASE_SHA=c9d615b
 
 # fetch the release package from the official torus builds S3 bucket
-curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip -o 
-oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip
+curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip -o oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip
 ```
 
 ## Building a Release
