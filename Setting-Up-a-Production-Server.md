@@ -98,12 +98,12 @@ RECAPTCHA_SITE_KEY=<your_recaptcha_site_key>
 RECAPTCHA_PRIVATE_KEY=<your_recaptcha_private_key>
 
 ## Secret key base
-## A random 64 byte string. You can generate one by calling: mix phx.gen.secret
-# SECRET_KEY_BASE=<your_secret_key_base>
+## A random 64 byte string. You can generate one by calling: openssl rand -base64 64
+SECRET_KEY_BASE=<your_secret_key_base>
 
 ## Live view salt
-## A random 64 byte string. You can generate one by calling: mix phx.gen.secret
-# LIVE_VIEW_SALT=<your_liveview_salt>
+## A random 64 byte string. You can generate one by calling: openssl rand -base64 64
+LIVE_VIEW_SALT=<your_liveview_salt>
 
 ```
 For more configuration variables, see [oli.example.env](https://github.com/Simon-Initiative/oli-torus/blob/master/oli.example.env).
