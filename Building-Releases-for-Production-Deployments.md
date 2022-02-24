@@ -11,7 +11,7 @@ curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION
 
 ## Building a Release
 
-Torus recommends using [elixir releases](https://hexdocs.pm/mix/Mix.Tasks.Release.html) for production deployments. You will have to [have Elixir installed on your machine](https://elixir-lang.org/install.html) to build Torus.
+Torus recommends using [elixir releases](https://hexdocs.pm/mix/Mix.Tasks.Release.html) for production deployments. You will have to have [Elixir installed on your machine](https://elixir-lang.org/install.html) to build Torus.
 
 A release can be created by executing [the following script](https://github.com/Simon-Initiative/oli-torus/blob/master/.github/actions/torus-builder/entrypoint.sh) in the oli-torus repository with a current git commit SHA set to `RELEASE_SHA`. This will compile a release for the system architecture on which it is executed:
 ```
