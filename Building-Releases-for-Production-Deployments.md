@@ -68,3 +68,20 @@ Restart the server
 ./oli/bin/oli daemon
 ```
 
+## NOTES
+
+- If you run into the following AppSignal compile error, you must [install OpenSSL 1.1](https://gist.github.com/fernandoaleman/5459173e24d59b45ae2cfc618e20fe06) in order for AppSignal to compile and work properly.
+   ```
+   ==> appsignal
+   Downloading agent release
+   AppSignal installation failed: Could not download archive from any of our mirrors.
+   Please make sure your network allows access to any of these mirrors.
+   Attempted to download the archive from the following urls:
+   - URL: https://appsignal-agent-releases.global.ssl.fastly.net/7376537/appsignal-x86_64-linux-all-static.tar.gz
+   - Error (hackney response):
+   {:error, {:options, {:insufficient_crypto_support, {:"tlsv1.3", {:versions, [:"tlsv1.3", :"tlsv1.2"]}}}}}
+
+   - URL: https://d135dj0rjqvssy.cloudfront.net/7376537/appsignal-x86_64-linux-all-static.tar.gz
+   - Error (hackney response):
+   {:error, {:options, {:insufficient_crypto_support, {:"tlsv1.3", {:versions, [:"tlsv1.3", :"tlsv1.2"]}}}}}
+   ```
