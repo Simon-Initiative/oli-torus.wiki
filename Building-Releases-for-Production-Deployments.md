@@ -50,7 +50,7 @@ unzip oli-*.zip -d oli
 chmod -R +x ./oli
 
 # cleanup release zip
-rm -rf ./oli.zip
+rm -rf ./oli-*.zip
 ```
 
 Migrate and Seed Database
