@@ -17,7 +17,7 @@ A release can be created by executing [the following script](https://github.com/
 ```
 # clone the oli-torus repository
 cd /tmp
-git clone git@github.com:Simon-Initiative/oli-torus.git
+git clone https://github.com/Simon-Initiative/oli-torus.git
 cd oli-torus
 
 RELEASE_SHA=$(git rev-parse --short HEAD)
