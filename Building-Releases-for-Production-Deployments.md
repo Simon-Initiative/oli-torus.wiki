@@ -15,6 +15,11 @@ Torus recommends using [elixir releases](https://hexdocs.pm/mix/Mix.Tasks.Releas
 
 A release can be created by executing [the following script](https://github.com/Simon-Initiative/oli-torus/blob/master/.github/actions/torus-builder/entrypoint.sh) in the oli-torus repository with a current git commit SHA set to `RELEASE_SHA`. This will compile a release for the system architecture on which it is executed:
 ```
+# clone the oli-torus repository
+cd /tmp
+git clone git@github.com:Simon-Initiative/oli-torus.git
+cd oli-torus
+
 RELEASE_SHA=$(git rev-parse --short HEAD)
 sh .github/actions/torus-builder/entrypoint.sh
 ```
