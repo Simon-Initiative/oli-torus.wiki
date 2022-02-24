@@ -46,7 +46,7 @@ Prepare the release
 # remove old deployment, if one exists
 rm -rf ./oli/
 
-unzip oli.zip -d oli
+unzip oli-*.zip -d oli
 chmod -R +x ./oli
 
 # cleanup release zip
