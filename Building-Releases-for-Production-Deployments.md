@@ -27,7 +27,7 @@ sh .github/actions/torus-builder/entrypoint.sh
 You'll find the newly built release under `_build/prod/rel/oli`. This can be zipped and deployed however you see fit (e.g. sftp, S3 and curl, etc.).
 ```
 cd _build/prod/rel/oli
-zip -r ../../../../oli-${{ steps.info.outputs.app_version }}-${{ steps.info.outputs.sha_short }}.zip *
+zip -r ../../../../oli-${RELEASE_SHA}.zip *
 ```
 
 The release will contain all the necessary binaries to run Torus including the Erlang RunTime System and the BEAM virtual machine (except for NodeJS, which is expected to be installed on the target and available in the torus user's `PATH`). For more information on setting up a production environment, refer to the [Setting Up a Production Server](https://github.com/Simon-Initiative/oli-torus/wiki/Setting-Up-A-Production-Server) guide.
