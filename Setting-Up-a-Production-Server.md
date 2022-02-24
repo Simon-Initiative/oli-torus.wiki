@@ -123,11 +123,11 @@ curl --fail -L https://oli-torus-releases.s3.amazonaws.com/oli-${RELEASE_VERSION
 oli-${RELEASE_VERSION}-${RELEASE_SHA}.zip
 
 # unzip release
-unzip $BUILD_NAME.zip -d oli
+unzip oli-*.zip -d oli
 chmod -R +x ./oli
 
 # cleanup release zip
-rm -rf ./$BUILD_NAME.zip
+rm -rf ./oli-*.zip
 ```
 
 2. Import configs
