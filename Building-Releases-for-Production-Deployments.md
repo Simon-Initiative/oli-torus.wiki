@@ -20,6 +20,10 @@ cd /tmp
 git clone https://github.com/Simon-Initiative/oli-torus.git
 cd oli-torus
 
+# setup build dependencies
+npm install -g yarn
+yarn --cwd ./assets
+
 RELEASE_SHA=$(git rev-parse --short HEAD)
 sh .github/actions/torus-builder/entrypoint.sh
 ```
