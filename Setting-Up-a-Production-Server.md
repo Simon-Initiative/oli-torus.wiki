@@ -1,5 +1,5 @@
 # Overview
-There are many different ways to structure your own production instance of Torus. This guide will outline a simple, single-app server method for getting a production instance of torus up-and-running on a linux environment of your choice. These instructions are geared specifically for and tested on Amazon Linux 2/RHEL 7 linux machine, but should be easily adaptable to other linux distros such as Debian or Ubuntu.
+There are many different ways to structure your own production instance of Torus. This guide will outline a simple, single-app server method for getting a production instance of torus up-and-running on a linux environment of your choice. These instructions are geared specifically for and tested on Amazon Linux 2 machine, but should be easily adaptable to other linux distros such as Debian or Ubuntu.
 
 If this all seems a bit too technical and you just want to use or try out Torus without maintaining all the infrastructure, check out the Open Learning Initiative's production instance at [proton.oli.cmu.edu](https://proton.oli.cmu.edu) where you can easily get started by creating an authoring account for free.
 
@@ -112,7 +112,7 @@ For more configuration variables, see [oli.example.env](https://github.com/Simon
 
 Torus releases are built automatically on each new commit to master. These prebuilt releases are created specifically for Amazon Linux 2, but Torus can also be built for any other platform using the [Building Releases and Production Deployments](Building-Releases-for-Production-Deployments) guide and continuing at Step 2.
 
-## Using a Prebuilt Release with Amazon Linux 2/RHEL (Recommended)
+## Using a Prebuilt Release with Amazon Linux 2 (Recommended)
 1. Download a prebuilt release by first identifying the version number and first 7 digits of the release SHA you wish to deploy. These can be found on the [releases page](https://github.com/Simon-Initiative/oli-torus/releases) on the left side of each release (recommended), or alternatively for unstable bleeding-edge builds the [master commit history](https://github.com/Simon-Initiative/oli-torus/commits/master) can be used in combination with whichever version is set in mix.exs for that particular commit.
 ```
 RELEASE_VERSION=0.18.3
@@ -281,12 +281,6 @@ backend www
 # Firewall Configuration
 
 If your server has a firewall, be sure to open the necessary tcp ports. If using HAProxy, these will probably be `80/tcp` and `443/tcp`. If using a load balancer and you have `HTTP_PORT` configured, then that should be the port you expose.
-
-For example, on Amazon Linux 2/RHEL 7
-```
-sudo firewall-cmd --zone=public --add-port=80/tcp --add-port=443/tcp --permanent 
-sudo firewall-cmd --reload
-```
 
 # Systemd and autostart on reboot
 
