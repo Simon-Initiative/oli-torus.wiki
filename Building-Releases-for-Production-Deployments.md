@@ -20,7 +20,7 @@ cd /tmp
 git clone https://github.com/Simon-Initiative/oli-torus.git
 cd oli-torus
 
-# setup build dependencies
+# setup asset build dependencies
 npm install -g yarn
 yarn --cwd ./assets
 
