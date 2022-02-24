@@ -25,7 +25,7 @@ cd _build/prod/rel/oli
 zip -r ../../../../oli-${{ steps.info.outputs.app_version }}-${{ steps.info.outputs.sha_short }}.zip *
 ```
 
-The release will contain all the necessary binaries to run Torus including the Erlang RunTime System and the BEAM virtual machine except for NodeJS, which is expected to be installed on the target and available in the torus user's `PATH`. For more information on setting up a production environment, refer to the [Setting Up a Production Server](https://github.com/Simon-Initiative/oli-torus/wiki/Setting-Up-A-Production-Server) guide.
+The release will contain all the necessary binaries to run Torus including the Erlang RunTime System and the BEAM virtual machine (except for NodeJS, which is expected to be installed on the target and available in the torus user's `PATH`). For more information on setting up a production environment, refer to the [Setting Up a Production Server](https://github.com/Simon-Initiative/oli-torus/wiki/Setting-Up-A-Production-Server) guide.
 
 Once a release has been created and deployed to the target machine where you intend to run it, you can
 execute predefined [release commands](Setting-Up-a-Production-Server#command-reference) to start/stop/daemonize the app.
