@@ -70,7 +70,7 @@ Restart the server
 
 ## NOTES
 
-- If you run into the following AppSignal compile error, you must [install OpenSSL 1.1](https://gist.github.com/fernandoaleman/5459173e24d59b45ae2cfc618e20fe06) in order for AppSignal to compile and work properly.
+- If you run into the following deps build error, you must [install OpenSSL 1.1](https://gist.github.com/fernandoaleman/5459173e24d59b45ae2cfc618e20fe06) in order for AppSignal to compile and work properly.
    ```
    ==> appsignal
    Downloading agent release
