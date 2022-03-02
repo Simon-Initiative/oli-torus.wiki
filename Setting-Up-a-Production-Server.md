@@ -9,6 +9,11 @@ Torus requires a few services that are necessary for it to run, the setup of whi
 
 1. VPS (e.g. AWS, Azure, DigitalOcean, Self-hosted) linux server with SSH access
    * Torus requires NodeJS 15+ to be installed on the deployment machine. If `node` is not available in the torus path, you can use the `NODE_PATH` environment variable to configure the path.
+   * Releases are built using openssl11-devel for erlang which means that OpenSSL 1.1.1 is required to be installed on the deployment target.
+     ```
+     sudo yum install openssl11
+     ```
+
 2. S3-Compliant bucket (e.g. AWS S3, Backblaze B2, Self-hosted MinIO), public read-accessible
    - Torus will need the **Access Key ID** and the **Secret Access Key** for writable access
    - Access: **Public**, Block *all* public access: **Off**
