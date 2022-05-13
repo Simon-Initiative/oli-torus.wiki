@@ -95,9 +95,29 @@ Canvas requires elevated privileges to configure LTI 1.3 Developer Keys and Apps
 
     <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/client_id.png" width="200px" />
 
-#### Add Torus as an External Tool link in your Canvas course
+#### Add Torus as an External Tool link (App) in your LMS (recommended)
+
+This will enable torus to be used by any course in the LMS and will only require a single registration request.
 
 Canvas Docs: https://community.canvaslms.com/t5/Admin-Guide/How-do-I-configure-an-external-app-for-an-account-using-a-client/ta-p/202
+
+1.  Navigate to your canvas admin panel "Admin" > [account name] > "Settings" > "Apps"
+
+1. Select Configuration Type "By Client ID" and insert the **Client ID** we kept from the previous steps. Click "Submit". When prompted to install the tool, select "Install".
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/add_app.png" width="800px" />
+
+1. We must configure this specific deployment with torus, as mentioned in the previous section 'Configuring LTI 1.3 in Torus'. To do this, we must get the **Deployment ID** by Selecting the "gear" menu > Deployment Id.
+
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/deployment_gear_icon.png" width="200px" />
+
+    <img src="https://raw.githubusercontent.com/Simon-Initiative/oli-torus/master/docs/images/deployment_id.png" width="500px" />
+
+    Copy this entire ID and use it to configure a deployment in Torus as outlined in the previous section 'Configuring LTI 1.3 in Torus'.
+
+
+#### Add Torus as an External Tool link (App) in your Canvas course
+
+This will enable torus to be used by a single course and will only require a registration request for every course that uses this method.
 
 1.  Navigate to your course and click "Settings" > "Apps"
 
