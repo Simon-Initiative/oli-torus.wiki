@@ -18,13 +18,14 @@
 - System Design
   - [Introduction](System-Design-Introduction)
   - [High-level concepts](System-Design)
-  - [Miscellaneous Design Notes](Torus-Development)
+  - [Core Domain Model](Core-Domain-Model)
   - [Attempt Design](Attempt-Design)
   - Publishing
     - [Publication Model](Publication-Model)
     - [Attempt Handling](Publishing-Attempt-Handling)
   - [Document Locking Approach](Document-Locking-Approach)
   - [GDPR Cookie Compliance](GDPR-Cookie-Compliance)
+  - [Miscellaneous Design Notes](Torus-Development)
   - Page and Content Models
     - [Page Model](Page-Model)
 - Activity SDK
