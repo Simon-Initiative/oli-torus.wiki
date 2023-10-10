@@ -51,7 +51,7 @@ Torus requires a few services that are necessary for it to run, the setup of whi
      ```
 3. Postgres 9 or later, network accessible from the VPS/server
    - Torus will need a database **db_username** and **db_password** to access the database.
-   - The configured user must have database create permissions for initial setup. Alternatively, the database can be manually created and use the `Oli.ReleaseTasks.migrate_and_seed()` command instead of `Oli.ReleaseTasks.setup()` in the instructions below.
+   - The configured user must have database create permissions for initial setup. Alternatively, the database can be manually created and use the `Oli.Release.migrate_and_seed()` command instead of `Oli.Release.setup()` in the instructions below.
 
 
 # Initial Setup
@@ -142,7 +142,7 @@ set -a; source ./oli.env
 
 3. Initialize the Database
 ```
-./oli/bin/oli eval "Oli.ReleaseTasks.setup()"
+./oli/bin/oli eval "Oli.Release.setup()"
 ```
 
 4. Start Torus
@@ -196,25 +196,25 @@ set -a; source ./oli.env
 ### Initial setup
 Create, migrate, and seed the database before first run
 ```
-./oli/bin/oli eval "Oli.ReleaseTasks.setup"
+./oli/bin/oli eval "Oli.Release.setup"
 ```
 
 ### Seed the database
 After a new release is deployed, it is a good idea to run this task to apply any migrations
 ```
-./oli/bin/oli eval "Oli.ReleaseTasks.seed"
+./oli/bin/oli eval "Oli.Release.seed"
 ```
 
 ### Migrate the database
 After a new release is deployed, it is a good idea to run this task to apply any migrations
 ```
-./oli/bin/oli eval "Oli.ReleaseTasks.migrate"
+./oli/bin/oli eval "Oli.Release.migrate"
 ```
 
 ### Rollback a database migration
 After a new release is deployed, it is a good idea to run this task to apply any migrations
 ```
-./oli/bin/oli eval "Oli.ReleaseTasks.rollback(:oli, "<migration_version_to_rollback_to>")"
+./oli/bin/oli eval "Oli.Release.rollback(:oli, "<migration_version_to_rollback_to>")"
 ```
 
 ### Reset the database
@@ -224,10 +224,10 @@ After a new release is deployed, it is a good idea to run this task to apply any
 ## WARNING! The following command will wipe all data in the database. Please use caution! ##
 ############################################################################################
 ## reset the database (requires interactive confirmation)
-./oli/bin/oli eval "Oli.ReleaseTasks.reset()"
+./oli/bin/oli eval "Oli.Release.reset()"
 
 ## reset the database (no interactive confirmation for scripting purposes, you better know what you are doing)
-./oli/bin/oli eval "Oli.ReleaseTasks.reset(%{ force: true })"
+./oli/bin/oli eval "Oli.Release.reset(%{ force: true })"
 ```
 
 Other public functions defined in [lib/oli/release.ex](https://github.com/Simon-Initiative/oli-torus/blob/master/lib/oli/release.ex) are also available as tasks in this way.
