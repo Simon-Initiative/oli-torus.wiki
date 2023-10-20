@@ -87,16 +87,15 @@ with the Torus server running directly on the host machine.
 1. Open your web browser to `https://localhost`.
 
 
-### Working on NG23?
-
-If so, you will have to make some [additional setup steps](https://github.com/Simon-Initiative/oli-torus/wiki/Setup-Dev-Enviroment-(aditional-steps-for-NG23))
-
 ### Notes
 
 > In order to sign in, you must use **https** and accept the self-signed cert browser warning to avoid CSRF issues. If you would like to provide your own cert instead of accepting the included one, simply replace `priv/ssl/localhost.crt` -or- use the localhost tunneling method below to generate a public URL with SSL enabled.
 
 > Docker is not a strict dependency.  We use it here to simplify the install and running of Postgres. You can choose to install and run Postgres bare-metal, but you will not be able to use the **Mostly Automated Steps** above (since the `./devmode.sh` script depends on Docker).
 
+## Working on NG23?
+
+If so, you will have to make some [additional setup steps](https://github.com/Simon-Initiative/oli-torus/wiki/Setup-Dev-Enviroment-(aditional-steps-for-NG23))
 
 ## Running Tests
 
