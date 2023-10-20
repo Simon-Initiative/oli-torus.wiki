@@ -89,7 +89,7 @@ with the Torus server running directly on the host machine.
 
 ### Working on NG23?
 
-If so, you will have to make some additional setup steps
+If so, you will have to make some [additional setup steps](https://github.com/Simon-Initiative/oli-torus/wiki/Setup-Dev-Enviroment-(aditional-steps-for-NG23))
 
 ### Notes
 
