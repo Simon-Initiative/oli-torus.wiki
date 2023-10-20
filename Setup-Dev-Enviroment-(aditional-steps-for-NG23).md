@@ -1,1 +1,2 @@
-placeholder
+1. Install pgvector extension as explained [here](https://github.com/pgvector/pgvector#installation)
+2. Provide OPEN AI api keys in `oli.env`. You will have to re-run `source oli.env` before running the server.
