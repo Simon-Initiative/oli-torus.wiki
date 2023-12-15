@@ -93,6 +93,7 @@ EMAIL_REPLY_TO=<admin@example.edu>
 AWS_ACCESS_KEY_ID=<your_aws_access_key>
 AWS_SECRET_ACCESS_KEY=<your_aws_secret_access_key>
 AWS_REGION=<your_aws_region>
+AWS_S3_HOST=<optional:your_aws_host|defaults to s3.amazonaws.com>
 
 ## S3 storage service config used for storing and serving media
 S3_MEDIA_BUCKET_NAME=<your_s3_media_bucket_name>
