@@ -70,7 +70,7 @@
 - Spend time understanding the problem and proposed solution before diving into the details.
 - Be constructive and provide actionable feedback with examples where possible.
 - Confirm that all automated tests and checks have passed before proceeding.
-- ** You should run the branch locally and verify the bug fix or feature**
+- **You should run the branch locally and verify the bug fix or feature**
 ---
 
 ### **Review Approvals Should Consider**
