@@ -5,11 +5,11 @@
 
 ## Quick Summary
 
-- Purpose and Clarity: PRs should have a clear, defined purpose and a detailed description of what was changed and why
-- Organization, Documentation: Code changes should be well organized and include comments
-- Functional Correctness: Manual testing by the reviewer AND unit tests prove that the feature works or the bug is fixed
-- Error Handling and Logging: Exceptional returns and errors and handled at appropriate levels, logging is present and useful
-- Performance and Scalability: All performance and scalability best practices are followed
+- **Purpose and Clarity**: PRs should have a clear, defined purpose and a detailed description of what was changed and why
+- **Organization, Documentation**: Code changes should be well organized and include comments
+- **Functional Correctness**: Manual testing by the reviewer AND unit tests prove that the feature works or the bug is fixed
+- **Error Handling and Logging**: Exceptional returns and errors and handled at appropriate levels, logging is present and useful
+- **Performance and Scalability**: All performance and scalability best practices are followed
 
 ## Detailed Guidelines
 
