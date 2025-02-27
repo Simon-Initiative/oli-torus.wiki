@@ -44,7 +44,7 @@
   - [ ] For queries that are overly complex, consider breaking it down to multiple, simpler queries
   - [ ] There should be no instances of DB queries being made within an `Enum.map` or any other type of loop
   - [ ] Aggregrated tables (`ResourceSummary`, `ResponseSummar`) queries should be used in nearly all cases instead of querying across `ActivityAttempt` or `PartAttempt` records 
-  - [ ] For Delivery code, the `SectionResourceDepot` cache should be used instead of directly running resolver and section resource queries
+  - [ ] For Delivery code, the `SectionResourceDepot` cache should be used instead of directly running resolver and section resource queries for things like page titles, course hierarchy, schedule information, page details, etc.  
   - [ ] LiveViews should be optimizing their load time by using async assigns
   - [ ] LiveViews should only be storing in their assigns the information needed to render the view.  
 
