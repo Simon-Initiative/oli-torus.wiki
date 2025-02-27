@@ -50,6 +50,7 @@
 - [ ] Are controllers lightweight, delegating logic to contexts?
 - [ ] Are LiveView components split logically with minimal redundancy?
 - [ ] Are changes to the schema properly handled (e.g., migrations and validation logic)?
+- [ ] UI unit tests are NOT being used to verify non-UI code
 
 ## Frontend (if applicable)
 - [ ] Does the frontend code (HTML, TypeScript, React, etc.) follow best practices?
@@ -71,8 +72,3 @@
 - Be constructive and provide actionable feedback with examples where possible.
 - Confirm that all automated tests and checks have passed before proceeding.
 - **You should run the branch locally and verify the bug fix or feature**
----
-
-### **Review Approvals Should Consider**
-- The code is production-ready, adheres to standards, and solves the stated problem effectively.
-- The team consensus has been reached on any disputed changes.
