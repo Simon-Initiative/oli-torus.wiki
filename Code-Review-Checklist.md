@@ -19,6 +19,7 @@
     - [ ] A detailed explanation of the diagnosed root cause.
     - [ ] A clear description of what was done to fix the issue.
     - [ ] A description like "This fixes a bug in course preview" is **not acceptable**.
+  - [ ] For **Hot Fix PRs**, ensure the PR is targeted to the correct branch (for instance, `hotfix-v0.XX.X`), as specified in the JIRA ticket (source of truth)
 
 - [ ] **Organization, Documentation**
   - [ ] Is the code well-organized and easy to read?
