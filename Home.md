@@ -10,6 +10,7 @@
   - [Torus Releases](https://github.com/Simon-Initiative/oli-torus/releases)
   - [Building releases for production deployments](Building-Releases-for-Production-Deployments)
 - Process
+  - [Torus Quality Framework](Torus-Quality-Framework)
   - [Client side coding guide](Client-side-Coding-Guide)
   - [Server side coding guide](Server-side-Coding-Guide)
   - [Pull Request template](PR-Template)
