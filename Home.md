@@ -15,6 +15,7 @@
   - [Server side coding guide](Server-side-Coding-Guide)
   - [Pull Request template](PR-Template)
   - [Changelog and related processes](Core-Team-Development-Processes)  
+  - [Integration Branch Workflow](Integration-Branch-Workflow)
   - [CI/CD and Production deployment instructions](CI-CD-and-Deployment-Process)
 - System Design
   - [Introduction](System-Design-Introduction)
