@@ -6,7 +6,8 @@ Previously, developers opened PRs directly against `master`. After code review a
 
 ## Workflow
 
-1. **Create an integration branch from `master`.** The developer creates a dedicated integration branch for the feature.
+1. **Create an integration branch from `master`.** (see [Feature Integration Branches
+ docs](https://github.com/Simon-Initiative/oli-torus/blob/8d77a44407ddbee7992f23feac000554ca1d0950/guides/process/deployment.md) for more info about naming conventions). The developer creates a dedicated integration branch for the feature.
 2. **Open the initial implementation PR against the integration branch.** Create a working branch for the implementation and set the PR's base to the feature's integration branch.
 3. **Review and merge the PR.** Another developer reviews the work. Address review feedback, obtain approval, and merge the PR into the integration branch.
 4. **Repeat as needed.** Additional implementation PRs target the same integration branch. Each goes through developer review before merging. Every feature has at least one reviewed implementation PR; there is no limit on subsequent PRs.
