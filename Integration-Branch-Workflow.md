@@ -6,6 +6,8 @@ Previously, developers opened PRs directly against `master`. After code review a
 
 ## Workflow
 
+**NOTE: This workflow is to be followed for ALL work.  Bug fixes, multi task features and single task features**
+
 1. **Create an integration branch from `master`.** (see [Feature Integration Branches
  docs](https://github.com/Simon-Initiative/oli-torus/blob/8d77a44407ddbee7992f23feac000554ca1d0950/guides/process/deployment.md) for more info about naming conventions). The developer creates a dedicated integration branch for the feature.
 2. **Open the initial implementation PR against the integration branch.** Create a working branch for the implementation and set the PR's base to the feature's integration branch.
